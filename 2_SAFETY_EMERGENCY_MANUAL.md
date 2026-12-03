@@ -1703,6 +1703,7 @@ Each controlled document includes:
 | TRN-08 | Recurrency training completed on time | 901.219 | [ ] | |
 | TRN-09 | Competency assessments documented | 901.219 | [ ] | |
 | TRN-10 | Human factors training current | 901.219 | [ ] | |
+| TRN-11 | Annual Training Effectiveness Review completed and recorded (Training Manual 10.6) | 901.219 | [ ] | |
 
 #### 7.5.5 Maintenance Program Audit Checklist
 
@@ -1826,6 +1827,8 @@ The Program commits to continuous improvement through:
 | Full Management Review | Annual | AE, Chief Pilot |
 | Quarterly Status | Quarterly | Chief Pilot |
 | As-needed | As required | As appropriate |
+
+The Full Management Review includes the results of the Annual Training Effectiveness Review (Training Manual 10.6) and any changes made to training as a result.
 
 ---
 

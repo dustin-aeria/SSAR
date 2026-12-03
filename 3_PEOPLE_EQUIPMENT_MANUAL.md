@@ -484,6 +484,8 @@ These are separate from, and do not replace, the pilot certificate recency requi
 
 > Pilots fly each RPAS type regularly enough to remain comfortable and competent on it. Where a pilot is rusty on a type, or the Chief Pilot judges them to be, they fly with a trainer before taking an operational tasking on that type. This is a competence judgment rather than a fixed interval.
 
+Once a year the Organization also reviews how well its training is working, through an in-flight review (NIST Open Lane) and an oral review with members. See Training Manual Section 10.6.
+
 ### 2.14 Training Records
 
 Per CAR 901.223, maintain records of:
@@ -826,6 +828,7 @@ The Chief Pilot is responsible for the day-to-day management of RPAS operations,
 | Training Program | Oversee training program delivery and effectiveness | Ongoing |
 | Trainer Supervision | Supervise and evaluate trainers | Ongoing |
 | Curriculum Review | Review and approve training curriculum changes | Annual / as needed |
+| Training Effectiveness Review | Lead the annual in-flight and oral review (Training Manual 10.6) and report the results to the Accountable Executive | Annual |
 | Training Records | Ensure training records are complete and accurate | Reviewed at least annually |
 | Recurrency Enforcement | Ensure all pilots complete recurrency requirements | Ongoing |
 | Standards Calibration | Ensure consistent assessment standards across trainers | Semi-annual |
