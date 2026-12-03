@@ -4542,7 +4542,7 @@ The Program sets four participation requirements, detailed in Training Manual Se
 | 1 | Onboarding training completed before participating in Program operations (new members) |
 | 2 | Recurrent ground training, 2 hours per year |
 | 3 | 20 hours per year of drone team activity, counting training, activations, flight time, exercises, maintenance, and meetings |
-| 4 | 3 drone tasks per year, meaning participation in a tasking or realistic exercise in any crew role |
+| 4 | 1 drone task per year, meaning participation in a tasking or realistic exercise in any crew role |
 
 These are separate from, and do not replace, the pilot certificate recency requirements of CAR 901.56, 901.65, and 901.91.
 
@@ -4707,7 +4707,7 @@ This section establishes the pilot competency records system for Program RPAS op
 
 | Item | Standard |
 |------|----------|
-| Program participation | The four requirements of Training Manual 10.1: onboarding (new members), 2 hours annual recurrent ground training, 20 hours annual drone team activity, 3 drone tasks per year |
+| Program participation | The four requirements of Training Manual 10.1: onboarding (new members), 2 hours annual recurrent ground training, 20 hours annual drone team activity, 1 drone task per year |
 | Certificate recency | Per CAR 901.56, 901.65, or 901.91 as applicable to the certificate held, within the preceding 24 months |
 | Type competence | Pilot is comfortable and competent on each type flown, in the Chief Pilot's judgment. Where not, a flight with a trainer is required before operational tasking on that type |
 | Specialised operations | Same standard applies to BVLOS, high altitude, and payload delivery: demonstrated comfort with the operation rather than a fixed interval |
@@ -6537,7 +6537,7 @@ The Program sets four participation requirements. Everything else in this manual
 | 1 | **Onboarding training** completed before participating in Program operations | New members |
 | 2 | **Recurrent ground training**, 2 hours per year | All Program members |
 | 3 | **20 hours per year of drone team activity**, counting training, activations, flight time, exercises, maintenance sessions, and meetings | All Program members |
-| 4 | **3 drone tasks per year**, meaning participation in a tasking or a realistic exercise in any crew role | All Program members |
+| 4 | **1 drone task per year**, meaning participation in a tasking or a realistic exercise in any crew role | All Program members |
 
 Members who do not meet these participate on a case-by-case basis at the Chief Pilot's discretion, which may include additional supervised activity before returning to operational tasking.
 

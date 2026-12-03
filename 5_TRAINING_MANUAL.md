@@ -1053,7 +1053,7 @@ The Program sets four participation requirements. Everything else in this manual
 | 1 | **Onboarding training** completed before participating in Program operations | New members |
 | 2 | **Recurrent ground training**, 2 hours per year | All Program members |
 | 3 | **20 hours per year of drone team activity**, counting training, activations, flight time, exercises, maintenance sessions, and meetings | All Program members |
-| 4 | **3 drone tasks per year**, meaning participation in a tasking or a realistic exercise in any crew role | All Program members |
+| 4 | **1 drone task per year**, meaning participation in a tasking or a realistic exercise in any crew role | All Program members |
 
 Members who do not meet these participate on a case-by-case basis at the Chief Pilot's discretion, which may include additional supervised activity before returning to operational tasking.
 
