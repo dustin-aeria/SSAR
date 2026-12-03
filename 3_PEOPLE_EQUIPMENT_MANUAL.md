@@ -476,13 +476,15 @@ The Program sets four participation requirements, detailed in Training Manual Se
 | 1 | Onboarding training completed before participating in Program operations (new members) |
 | 2 | Recurrent ground training, 2 hours per year |
 | 3 | 20 hours per year of drone team activity, counting training, activations, flight time, exercises, maintenance, and meetings |
-| 4 | 3 drone tasks per year, meaning participation in a tasking or realistic exercise in any crew role |
+| 4 | 1 drone task per year, meaning participation in a tasking or realistic exercise in any crew role |
 
 These are separate from, and do not replace, the pilot certificate recency requirements of CAR 901.56, 901.65, and 901.91.
 
 ### 2.13 Ongoing Development
 
 > Pilots fly each RPAS type regularly enough to remain comfortable and competent on it. Where a pilot is rusty on a type, or the Chief Pilot judges them to be, they fly with a trainer before taking an operational tasking on that type. This is a competence judgment rather than a fixed interval.
+
+Once a year the Organization also reviews how well its training is working, through an in-flight review (NIST Open Lane) and an oral review with members. See Training Manual Section 10.6.
 
 ### 2.14 Training Records
 
@@ -639,7 +641,7 @@ This section establishes the pilot competency records system for Program RPAS op
 
 | Item | Standard |
 |------|----------|
-| Program participation | The four requirements of Training Manual 10.1: onboarding (new members), 2 hours annual recurrent ground training, 20 hours annual drone team activity, 3 drone tasks per year |
+| Program participation | The four requirements of Training Manual 10.1: onboarding (new members), 2 hours annual recurrent ground training, 20 hours annual drone team activity, 1 drone task per year |
 | Certificate recency | Per CAR 901.56, 901.65, or 901.91 as applicable to the certificate held, within the preceding 24 months |
 | Type competence | Pilot is comfortable and competent on each type flown, in the Chief Pilot's judgment. Where not, a flight with a trainer is required before operational tasking on that type |
 | Specialised operations | Same standard applies to BVLOS, high altitude, and payload delivery: demonstrated comfort with the operation rather than a fixed interval |
@@ -826,6 +828,7 @@ The Chief Pilot is responsible for the day-to-day management of RPAS operations,
 | Training Program | Oversee training program delivery and effectiveness | Ongoing |
 | Trainer Supervision | Supervise and evaluate trainers | Ongoing |
 | Curriculum Review | Review and approve training curriculum changes | Annual / as needed |
+| Training Effectiveness Review | Lead the annual in-flight and oral review (Training Manual 10.6) and report the results to the Accountable Executive | Annual |
 | Training Records | Ensure training records are complete and accurate | Reviewed at least annually |
 | Recurrency Enforcement | Ensure all pilots complete recurrency requirements | Ongoing |
 | Standards Calibration | Ensure consistent assessment standards across trainers | Semi-annual |

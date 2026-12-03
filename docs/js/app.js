@@ -3765,7 +3765,7 @@ function showTrainingCalendar() {
                         <tr><td style="text-align:center; font-weight:700;">1</td><td>Onboarding training before participating in Program operations (new members)</td></tr>
                         <tr><td style="text-align:center; font-weight:700;">2</td><td>Recurrent ground training, 2 hours per year</td></tr>
                         <tr><td style="text-align:center; font-weight:700;">3</td><td>20 hours per year of drone team activity: training, activations, flight time, exercises, maintenance, meetings</td></tr>
-                        <tr><td style="text-align:center; font-weight:700;">4</td><td>3 drone tasks per year, in any crew role</td></tr>
+                        <tr><td style="text-align:center; font-weight:700;">4</td><td>1 drone task per year, in any crew role</td></tr>
                     </tbody>
                 </table>
             </div>

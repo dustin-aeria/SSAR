@@ -1053,7 +1053,7 @@ The Program sets four participation requirements. Everything else in this manual
 | 1 | **Onboarding training** completed before participating in Program operations | New members |
 | 2 | **Recurrent ground training**, 2 hours per year | All Program members |
 | 3 | **20 hours per year of drone team activity**, counting training, activations, flight time, exercises, maintenance sessions, and meetings | All Program members |
-| 4 | **3 drone tasks per year**, meaning participation in a tasking or a realistic exercise in any crew role | All Program members |
+| 4 | **1 drone task per year**, meaning participation in a tasking or a realistic exercise in any crew role | All Program members |
 
 Members who do not meet these participate on a case-by-case basis at the Chief Pilot's discretion, which may include additional supervised activity before returning to operational tasking.
 
@@ -1085,6 +1085,25 @@ The 2 hours of annual recurrent ground training covers, as relevant in the year:
 ### 10.5 Proficiency Concerns
 
 > If a trainer identifies significant performance issues during any training or operation (for example poor risk assessment or erratic control inputs), the pilot may be stood down from operational tasking pending additional training or a fitness evaluation. This is a competence judgment and does not depend on hours flown or time elapsed.
+
+### 10.6 Annual Training Effectiveness Review - CAR 901.219(2)(c)
+
+Once a year each Organization reviews whether its training program is working. The review looks at the program, not the individual. It has two parts. Every active Program pilot takes part in both, and other crew members join the oral review.
+
+| Part | What happens | What it tells the Organization |
+|------|--------------|--------------------------------|
+| In-flight review | Each pilot flies one scored run of the NIST Open Lane test (Section 11.3, directions in 11.6.4) | Whether flying skill is holding or improving, by comparing scores with earlier runs |
+| Oral review | A general discussion on how members feel about their training, held one-on-one or as a team | What the training does well, what is missing, and where members do not feel prepared |
+
+**Oral review.** The discussion is open and informal. It starts from one question: how do you feel about your training? Follow-up questions are up to the person leading it. The season review session (Section 11.4, theme 6) is a suitable time to hold it.
+
+**Who leads it.** The Chief Pilot, or a trainer the Chief Pilot designates.
+
+**What happens with the results.** The Chief Pilot compares the year's NIST Open Lane scores with earlier results and notes the main points raised in the oral review. Where scores have dropped, or the discussion points to a gap, the training plan for the coming year is changed to address it. The results and any changes are reported to the Accountable Executive at the annual management review (Safety Manual 7.8).
+
+**Record.** Each review is recorded with the date, who took part, the NIST Open Lane scores, the main points raised in the oral review, and any changes made to training. The record is kept with the Organization's training records (Section 13).
+
+> The review is not a pass or fail check on a pilot. A concern about an individual that comes up during the review is handled under Section 10.5.
 
 ---
 
@@ -1124,7 +1143,7 @@ A short run through these fundamentals at the start or finish of each session. D
 
 ### 11.3 Periodic Benchmark: NIST Open Lane
 
-The NIST Open Lane proficiency test is run on a regular schedule, for example at the start and end of each season or once a quarter. It is a standard, scored flight test built for public safety drone teams, so it produces real numbers to track each pilot's progress over time. Setup and directions are in 11.6.
+The NIST Open Lane proficiency test is run on a regular schedule, for example at the start and end of each season or once a quarter. It is a standard, scored flight test built for public safety drone teams, so it produces real numbers to track each pilot's progress over time. One scored run each year is the in-flight part of the Annual Training Effectiveness Review (Section 10.6). Setup and directions are in 11.6.
 
 ### 11.4 Session Themes
 
@@ -1390,6 +1409,7 @@ Per CAR 901.223, maintain records of:
 - Qualifications achieved with expiry dates
 - Recurrency training completion
 - Progression decisions and hold points
+- Annual Training Effectiveness Review records (Section 10.6)
 
 ### 12.2 Pilot Training Record Template
 
