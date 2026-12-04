@@ -1,7 +1,7 @@
 // the Program RPOC Content Data
 // Full comprehensive content from all 5 consolidated manuals
 // Generated: 2026-03-09 | Updated: 2026-12-02 (Annual Training Effectiveness Review, Training Manual 10.6)
-// When this timestamp is newer than a section's Supabase updated_at, the site shows this copy.
+// The site reads its content from this file only. It mirrors the manual .md files in the repository.
 const RPOC_CONTENT_UPDATED = '2026-12-03T00:16:00Z';
 
 const RPOC_CONTENT = {

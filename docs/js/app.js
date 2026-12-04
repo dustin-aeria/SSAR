@@ -1,14 +1,8 @@
 // S2S RPOC Web Application
 // Main application logic with enhanced visual styling
 
-// Supabase Configuration
-const SUPABASE_URL = 'https://falrucbgwtpnzvodmytu.supabase.co';
-const SUPABASE_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImZhbHJ1Y2Jnd3Rwbnp2b2RteXR1Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQwMDYwMDcsImV4cCI6MjA4OTU4MjAwN30.hErSxGCeHDLFZu_9tYb0dKjz7bVgg_w10vKAYDwtqvI';
-
-// Initialize Supabase client
-const supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
-
-// Content cache (populated from Supabase)
+// Content comes from js/content.js, which mirrors the manual .md files in the
+// repository. The repository is the only place content is edited.
 let contentCache = {};
 let contentLoaded = false;
 
@@ -28,31 +22,9 @@ document.addEventListener('DOMContentLoaded', () => {
     const backToTop = document.getElementById('back-to-top');
     const menuToggle = document.getElementById('menu-toggle');
     const sidebar = document.querySelector('.sidebar');
-    const editBtn = document.getElementById('edit-btn');
-    const editOverlay = document.getElementById('edit-overlay');
-    const editContent = document.getElementById('edit-content');
-    const editPreview = document.getElementById('edit-preview');
-    const editTitle = document.getElementById('edit-title');
-    const editSave = document.getElementById('edit-save');
-    const editClose = document.getElementById('edit-close');
-    const editPreviewToggle = document.getElementById('edit-preview-toggle');
-    const editBody = document.querySelector('.edit-body');
-
-    // Admin Login Elements
-    const adminLoginOverlay = document.getElementById('admin-login-overlay');
-    const adminLoginClose = document.getElementById('admin-login-close');
-    const adminEmail = document.getElementById('admin-email');
-    const adminPassword = document.getElementById('admin-password');
-    const adminLoginSubmit = document.getElementById('admin-login-submit');
-    const adminLoginError = document.getElementById('admin-login-error');
-    const adminLogoutBtn = document.getElementById('admin-logout-btn');
-
     // State
     let currentSection = 'operations';
     let isDarkMode = localStorage.getItem('darkMode') === 'true';
-    let isEditing = false;
-    let editViewMode = 'edit'; // 'edit', 'preview', 'split'
-    let isAuthenticated = false;
 
     // Optimized lookup tables for cell color coding (must be defined before init)
     const EXACT_MATCH_CLASSES = {
@@ -173,8 +145,6 @@ document.addEventListener('DOMContentLoaded', () => {
     ];
 
     // Initialize
-    init();
-
     async function init() {
         // Apply saved theme
         if (isDarkMode) {
@@ -182,11 +152,8 @@ document.addEventListener('DOMContentLoaded', () => {
             themeToggle.innerHTML = '<i class="fas fa-sun"></i>';
         }
 
-        // Check authentication status
-        await checkAuth();
-
-        // Load content from Supabase
-        await loadContentFromSupabase();
+        // Load content from content.js
+        loadContent();
 
         // Load initial section
         loadSection(currentSection);
@@ -198,40 +165,12 @@ document.addEventListener('DOMContentLoaded', () => {
         setupKeyboardNavigation();
     }
 
-    async function loadContentFromSupabase() {
-        try {
-            const { data, error } = await supabaseClient
-                .from('rpoc_content')
-                .select('*')
-                .eq('status', 'active');
-
-            if (error) throw error;
-
-            // Build content cache from Supabase data.
-            // Where the static content.js copy is newer than the Supabase row
-            // (RPOC_CONTENT_UPDATED vs updated_at), show the static copy instead.
-            data.forEach(row => {
-                const staticSection = (typeof RPOC_CONTENT !== 'undefined') ? RPOC_CONTENT[row.section_key] : null;
-                const staticIsNewer = !!staticSection
-                    && typeof RPOC_CONTENT_UPDATED !== 'undefined'
-                    && new Date(RPOC_CONTENT_UPDATED) > new Date(row.updated_at);
-                contentCache[row.section_key] = {
-                    title: row.title,
-                    icon: row.icon,
-                    docCount: row.doc_count,
-                    content: staticIsNewer ? staticSection.content : row.content
-                };
-            });
-
+    function loadContent() {
+        if (typeof RPOC_CONTENT !== 'undefined') {
+            contentCache = RPOC_CONTENT;
             contentLoaded = true;
-            console.log('Content loaded from Supabase:', Object.keys(contentCache));
-        } catch (err) {
-            console.warn('Failed to load from Supabase, using static fallback:', err.message);
-            // Fallback to static content if available
-            if (typeof RPOC_CONTENT !== 'undefined') {
-                contentCache = RPOC_CONTENT;
-                contentLoaded = true;
-            }
+        } else {
+            console.error('content.js did not load: no manual content available');
         }
     }
 
@@ -310,69 +249,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
         // Print button
         printBtn.addEventListener('click', () => { window.print(); });
-
-        // Edit button
-        if (editBtn) {
-            editBtn.addEventListener('click', openEditor);
-        }
-
-        // Edit modal events
-        if (editClose) {
-            editClose.addEventListener('click', closeEditor);
-        }
-
-        if (editSave) {
-            editSave.addEventListener('click', saveContent);
-        }
-
-        if (editPreviewToggle) {
-            editPreviewToggle.addEventListener('click', toggleEditPreview);
-        }
-
-        // Admin login events
-        if (adminLoginClose) {
-            adminLoginClose.addEventListener('click', closeAdminLogin);
-        }
-
-        if (adminLoginSubmit) {
-            adminLoginSubmit.addEventListener('click', handleAdminLogin);
-        }
-
-        if (adminLogoutBtn) {
-            adminLogoutBtn.addEventListener('click', handleAdminLogout);
-        }
-
-        // Login form - handle Enter key
-        if (adminPassword) {
-            adminPassword.addEventListener('keypress', (e) => {
-                if (e.key === 'Enter') {
-                    handleAdminLogin();
-                }
-            });
-        }
-
-        if (adminEmail) {
-            adminEmail.addEventListener('keypress', (e) => {
-                if (e.key === 'Enter') {
-                    adminPassword.focus();
-                }
-            });
-        }
-
-        if (editOverlay) {
-            editOverlay.addEventListener('click', (e) => {
-                if (e.target === editOverlay) {
-                    closeEditor();
-                }
-            });
-        }
-
-        // Edit toolbar buttons
-        document.querySelectorAll('.edit-toolbar button[data-action]').forEach((btn) => {
-            btn.addEventListener('click', () => {
-                handleToolbarAction(btn.dataset.action);
-            });
-        });
 
         // Back to top
         window.addEventListener('scroll', () => {
@@ -1083,295 +959,11 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     }
 
-    // ========================================
-    // EDIT FUNCTIONALITY
-    // ========================================
 
-    // ========================================
-    // AUTHENTICATION FUNCTIONS
-    // ========================================
-
-    async function checkAuth() {
-        const { data: { session } } = await supabaseClient.auth.getSession();
-        isAuthenticated = !!session;
-        updateEditButtonVisibility();
-        return isAuthenticated;
-    }
-
-    function updateEditButtonVisibility() {
-        // Keep edit button visible - clicking it will prompt login if needed
-        if (editBtn) {
-            if (isAuthenticated) {
-                editBtn.style.opacity = '1';
-                editBtn.title = 'Edit Current Section';
-            } else {
-                editBtn.style.opacity = '0.6';
-                editBtn.title = 'Login to Edit';
-            }
-        }
-    }
-
-    function openAdminLogin() {
-        adminLoginOverlay.classList.add('active');
-        document.body.style.overflow = 'hidden';
-        adminEmail.focus();
-    }
-
-    function closeAdminLogin() {
-        adminLoginOverlay.classList.remove('active');
-        document.body.style.overflow = '';
-        adminEmail.value = '';
-        adminPassword.value = '';
-        adminLoginError.style.display = 'none';
-    }
-
-    async function handleAdminLogin() {
-        const email = adminEmail.value.trim();
-        const password = adminPassword.value;
-
-        if (!email || !password) {
-            showLoginError('Please enter both email and password');
-            return;
-        }
-
-        adminLoginSubmit.disabled = true;
-        adminLoginSubmit.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Logging in...';
-
-        try {
-            const { data, error } = await supabaseClient.auth.signInWithPassword({
-                email: email,
-                password: password
-            });
-
-            if (error) throw error;
-
-            isAuthenticated = true;
-            updateEditButtonVisibility();
-            closeAdminLogin();
-            alert('Login successful! You can now edit content.');
-
-        } catch (error) {
-            showLoginError(error.message || 'Login failed. Please check your credentials.');
-        } finally {
-            adminLoginSubmit.disabled = false;
-            adminLoginSubmit.innerHTML = '<i class="fas fa-sign-in-alt"></i> Login';
-        }
-    }
-
-    async function handleAdminLogout() {
-        await supabaseClient.auth.signOut();
-        isAuthenticated = false;
-        updateEditButtonVisibility();
-        closeAdminLogin();
-        alert('Logged out successfully.');
-    }
-
-    function showLoginError(message) {
-        adminLoginError.textContent = message;
-        adminLoginError.style.display = 'block';
-    }
-
-    function openEditor() {
-        // Check authentication first
-        if (!isAuthenticated) {
-            openAdminLogin();
-            return;
-        }
-
-        const section = contentCache[currentSection];
-        if (!section) {
-            alert('No section loaded to edit.');
-            return;
-        }
-
-        editTitle.textContent = `Edit: ${section.title}`;
-        editContent.value = section.content;
-        editOverlay.classList.add('active');
-        isEditing = true;
-        document.body.style.overflow = 'hidden';
-
-        // Update preview
-        updateEditPreview();
-    }
-
-    function closeEditor() {
-        editOverlay.classList.remove('active');
-        isEditing = false;
-        document.body.style.overflow = '';
-    }
-
-    function toggleEditPreview() {
-        if (editViewMode === 'edit') {
-            editViewMode = 'split';
-            editBody.classList.add('split-mode');
-            editBody.classList.remove('preview-mode');
-            editPreviewToggle.innerHTML = '<i class="fas fa-columns"></i> Split';
-        } else if (editViewMode === 'split') {
-            editViewMode = 'preview';
-            editBody.classList.remove('split-mode');
-            editBody.classList.add('preview-mode');
-            editPreviewToggle.innerHTML = '<i class="fas fa-edit"></i> Edit';
-        } else {
-            editViewMode = 'edit';
-            editBody.classList.remove('split-mode', 'preview-mode');
-            editPreviewToggle.innerHTML = '<i class="fas fa-eye"></i> Preview';
-        }
-        updateEditPreview();
-    }
-
-    function updateEditPreview() {
-        if (editViewMode !== 'edit') {
-            marked.setOptions({ breaks: true, gfm: true });
-            editPreview.innerHTML = marked.parse(editContent.value);
-        }
-    }
-
-    // Update preview on content change
-    if (editContent) {
-        editContent.addEventListener('input', () => {
-            if (editViewMode !== 'edit') {
-                updateEditPreview();
-            }
-        });
-    }
-
-    async function saveContent() {
-        const content = editContent.value;
-
-        // Save current scroll position
-        const savedScrollY = window.scrollY;
-
-        // Show saving state
-        editSave.innerHTML = '<i class="fas fa-spinner"></i> Saving...';
-        editSave.disabled = true;
-
-        try {
-            const { data, error } = await supabaseClient
-                .from('rpoc_content')
-                .update({
-                    content: content,
-                    updated_at: new Date().toISOString(),
-                    updated_by: 'web-editor'
-                })
-                .eq('section_key', currentSection)
-                .select();
-
-            if (error) throw error;
-
-            // Update local cache
-            contentCache[currentSection].content = content;
-
-            // Reload the section to show changes
-            loadSection(currentSection);
-
-            // Close editor
-            closeEditor();
-
-            // Restore scroll position after content loads
-            requestAnimationFrame(() => {
-                setTimeout(() => {
-                    window.scrollTo(0, savedScrollY);
-                }, 50);
-            });
-
-            // Show success message
-            showNotification('Content saved successfully!', 'success');
-
-        } catch (err) {
-            console.error('Save failed:', err);
-            showNotification('Failed to save: ' + err.message, 'error');
-        } finally {
-            editSave.innerHTML = '<i class="fas fa-save"></i> Save';
-            editSave.disabled = false;
-        }
-    }
-
-    function showNotification(message, type) {
-        const notification = document.createElement('div');
-        notification.className = `notification notification-${type}`;
-        notification.innerHTML = `
-            <i class="fas fa-${type === 'success' ? 'check-circle' : 'exclamation-circle'}"></i>
-            <span>${message}</span>
-        `;
-        notification.style.cssText = `
-            position: fixed;
-            bottom: 20px;
-            right: 20px;
-            padding: 12px 20px;
-            border-radius: 8px;
-            background: ${type === 'success' ? '#27ae60' : '#e74c3c'};
-            color: white;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            z-index: 10001;
-            animation: slideIn 0.3s ease;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
-        `;
-        document.body.appendChild(notification);
-
-        setTimeout(() => {
-            notification.style.animation = 'slideOut 0.3s ease';
-            setTimeout(() => notification.remove(), 300);
-        }, 3000);
-    }
-
-    function handleToolbarAction(action) {
-        const textarea = editContent;
-        const start = textarea.selectionStart;
-        const end = textarea.selectionEnd;
-        const text = textarea.value;
-        const selectedText = text.substring(start, end);
-
-        let insertion = '';
-        let cursorOffset = 0;
-
-        switch (action) {
-            case 'bold':
-                insertion = `**${selectedText || 'bold text'}**`;
-                cursorOffset = selectedText ? insertion.length : 2;
-                break;
-            case 'italic':
-                insertion = `*${selectedText || 'italic text'}*`;
-                cursorOffset = selectedText ? insertion.length : 1;
-                break;
-            case 'h2':
-                insertion = `## ${selectedText || 'Heading'}`;
-                cursorOffset = insertion.length;
-                break;
-            case 'h3':
-                insertion = `### ${selectedText || 'Heading'}`;
-                cursorOffset = insertion.length;
-                break;
-            case 'ul':
-                insertion = `- ${selectedText || 'List item'}`;
-                cursorOffset = insertion.length;
-                break;
-            case 'ol':
-                insertion = `1. ${selectedText || 'List item'}`;
-                cursorOffset = insertion.length;
-                break;
-            case 'table':
-                insertion = `\n| Column 1 | Column 2 | Column 3 |\n|----------|----------|----------|\n| Cell 1   | Cell 2   | Cell 3   |\n`;
-                cursorOffset = insertion.length;
-                break;
-            case 'link':
-                insertion = `[${selectedText || 'link text'}](url)`;
-                cursorOffset = selectedText ? insertion.length - 1 : 1;
-                break;
-            case 'hr':
-                insertion = `\n\n---\n\n`;
-                cursorOffset = insertion.length;
-                break;
-        }
-
-        const newText = text.substring(0, start) + insertion + text.substring(end);
-        textarea.value = newText;
-        textarea.focus();
-        textarea.setSelectionRange(start + cursorOffset, start + cursorOffset);
-
-        updateEditPreview();
-    }
+    // Start the app last, once everything above is defined. Content now loads
+    // synchronously from content.js, so init() must not run before the
+    // declarations further up this handler.
+    init();
 });
 
 // Quick Access Configuration - now with modal support
