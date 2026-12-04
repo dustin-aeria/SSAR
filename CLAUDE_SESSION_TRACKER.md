@@ -1,6 +1,12 @@
 # SSAR RPOC Web Tool - Claude Code Session Tracker
 
-**Last Updated:** 2026-03-20
+**Last Updated:** 2026-12-04
+
+> **2026-12-04: Supabase and the web editor were removed from the site.**
+> The repository is the only place content is edited. The site reads `docs/js/content.js`,
+> which mirrors the manual `.md` files at the repo root. To change content: edit the `.md`
+> file, make the same edit in `content.js`, bump the cache name in `docs/sw.js`, and merge to `main`.
+> Everything below about Supabase, the anon key, `update-supabase.js` and in-site editing is historical.
 **Project Status:** ACTIVE - Production Ready
 **Live URL:** https://ssarrpas.ca
 
