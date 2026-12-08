@@ -6,7 +6,7 @@
 
 | Document | PEQ-MANUAL |
 |----------|------------|
-| Version | 2.3 |
+| Version | 2.4 |
 | Effective | December 2026 |
 | Review Date | August 2027 |
 | Regulatory Reference | CAR 901.217-901.220, Standard 922 |
@@ -48,7 +48,7 @@ To define the specific duties, authority, and accountability of all personnel wi
 |-------|------|------------|------------------------|
 | 1 | Accountable Executive (AE) | Per Organization | Ultimate financial, legal, and regulatory responsibility for the Program RPAS Program |
 | 2 | Operations Manager | Accountable Executive | Day-to-day coordination and safety of RPAS operations |
-| 2 | Maintenance Manager | Accountable Executive | Airworthiness, maintenance control, and RPAS equipment readiness |
+| 2 | Person Responsible for RPAS Maintenance | Accountable Executive | Airworthiness, maintenance control, and RPAS equipment readiness |
 | 3 | Pilot in Command (PIC) | Operations Manager | Safe conduct of flight operations and regulatory compliance during missions |
 | 4 | Visual Observer (VO) | Pilot in Command | Situational awareness, hazard identification, and support of flight safety |
 
@@ -79,9 +79,9 @@ Responsible for the day-to-day coordination and safety of flight operations.
 | Briefings | Briefing the Pilot in Command (PIC) and team members on operational parameters |
 | Safety Management | Conducting incident/accident investigations and proposing amendments to procedures to enhance safety |
 
-#### 1.4.3 Maintenance Manager
+#### 1.4.3 Person Responsible for RPAS Maintenance
 
-Ensures the airworthiness of the RPAS fleet.
+Appointed by each Organization's Accountable Executive (CAR 901.220). The role may be held by any member trained to provide maintenance under the Program, and may be the Chief Pilot. Plans and oversees RPAS maintenance and ensures the airworthiness of the RPAS fleet.
 
 | Area | Responsibility |
 |------|----------------|
@@ -90,6 +90,7 @@ Ensures the airworthiness of the RPAS fleet.
 | Airworthiness | Verifying that all RPAS equipment complies with the latest technical/safety standards and hardware/software requirements before deployment |
 | Registration | Managing RPAS registration and ensuring proper marking/labeling on all aircraft |
 | Lockout Authority | Locking out equipment that is damaged or unserviceable and coordinating repairs or replacements |
+| Third-Party Maintenance | Coordinating arrangements with third-party maintenance providers, including the manufacturer's authorized service (CAR 901.220) |
 
 #### 1.4.4 Pilot in Command (PIC)
 
@@ -106,7 +107,7 @@ Has final authority over the safe operation of the aircraft during flight.
 
 Assists the PIC in maintaining safety and situational awareness.
 
-**Qualification.** A visual observer is a crew member trained to assist the pilot in ensuring the safe conduct of a flight (CAR 900.01). **VOs apply to all operation types.** The qualification is the same throughout: trained under this RPOC's training program (CAR 901.219). No pilot certificate is required to act as a VO. A trained VO may be used on any operation, whether a VO is required for it or simply useful.
+**Qualification.** A visual observer is a crew member trained to assist the pilot in ensuring the safe conduct of a flight (CAR 900.01). **VOs apply to all operation types.** The qualification is the same throughout: trained under this RPOC's training program (CAR 901.219). No pilot certificate is required to act as a VO, with one exception: on a flight above 400' AGL under an SFOC, the VO holds an RPA pilot certificate. A trained VO may be used on any operation, whether a VO is required for it or simply useful.
 
 For two specific operations the regulations add a requirement on top of the RPOC training. These are additions, not alternatives:
 
@@ -124,7 +125,7 @@ For two specific operations the regulations add a requirement on top of the RPOC
 
 ---
 
-### 1.6 Loadmaster
+### 1.5 Loadmaster
 
 > **STATUS: PROVISIONAL.** This role supports payload delivery operations, which are documented but not yet authorized for operational use. See Operations Manual Section 13.
 
@@ -157,7 +158,7 @@ The Loadmaster has the authority to stop a loading operation and to refuse a loa
 
 ### 2.1 Purpose
 
-This section establishes the pilot training program for Program RPAS operations, including Standard Scenario qualifications per CAR 901.220 and SORA competency requirements.
+This section establishes the pilot training program for Program RPAS operations, including Standard Scenario qualifications per CAR 901.219 and SORA competency requirements.
 
 ### 2.2 Training Program Structure
 
@@ -301,7 +302,7 @@ Upon completion of Advanced Training, pilots will be able to:
 
 | Topic | Competency |
 |-------|------------|
-| ATC Coordination Procedures | ATC-01: Proper coordination execution |
+| Air Traffic Notification and SFOC Coordination | ATC-01: Notification, and any coordination the SFOC requires, carried out correctly |
 | High Altitude Weather | WX-01: Altitude weather assessment |
 | Airspace and Traffic | AS-01: Traffic identification |
 | Emergency Procedures | EM-01: Emergency descent execution |
@@ -323,7 +324,7 @@ All pilots qualified for SAR operations must complete training on time-critical 
 
 #### 2.8.1 Learning Objectives
 
-- Understand SFOC conditions for STSC-003, including required ATS coordination
+- Understand SFOC conditions for STSC-003, including any coordination the SFOC requires
 - Recognize when time-critical SAR activation requires STSC-004 fallback
 - Apply scenario selection decision matrix during Rapid Site Survey
 - Plan and execute effective search under 400' AGL constraint
@@ -351,7 +352,7 @@ All pilots qualified for SAR operations must complete training on time-critical 
 - CRM principles
 - Fatigue recognition
 
-### 2.9.1 Human-Machine Interface (HMI) Evaluation (OSO#20)
+#### 2.9.1 Human-Machine Interface (HMI) Evaluation (OSO#20)
 
 #### Purpose
 
@@ -547,11 +548,11 @@ Pilots must demonstrate competency in:
 
 ### 3.5 STSC-003 High Altitude Assessment
 
-Pilots must demonstrate competency in operations above 400' AGL including STSC-003 requirements, ATC coordination, airspace assessment, traffic avoidance, lost visual reference procedures, and emergency descent.
+Pilots must demonstrate competency in operations above 400' AGL including STSC-003 requirements, air traffic notification, airspace assessment, traffic avoidance, lost visual reference procedures, and emergency descent.
 
 | Competency | Performance Standard | Assessment |
 |------------|---------------------|------------|
-| ATC coordination | Complete notification per procedure | Practical scenario |
+| Air traffic notification | Complete notification per procedure | Practical scenario |
 | Altitude management | Maintain assigned altitude | +/- 3m (10 ft) at altitude |
 | Traffic awareness | Identify and report traffic | Scenario response |
 | Weather assessment | Identify limiting conditions | Scenario questions |
@@ -624,7 +625,7 @@ Pilots must successfully complete the following scenarios:
 
 ### 4.1 Introduction
 
-This section establishes the pilot competency records system for Program RPAS operations per CAR 901.220.
+This section establishes the pilot competency records system for Program RPAS operations per CAR 901.219 and 901.223.
 
 ### 4.2 Qualification Structure
 
@@ -753,7 +754,7 @@ Proficiency checks are conducted when the Chief Pilot considers one useful, when
 
 ### 5.1 Chief Pilot Designation
 
-**Chief Pilot: appointed per Organization. Required credentials: Level 1 Complex pilot certificate (CAR 901.90); Flight Reviewer rating (CAR 901.176) recommended.**
+**Chief Pilot: appointed per Organization. Required credentials: the pilot certificate for the operations the Organization conducts (Advanced, CAR 901.64; Level 1 Complex, CAR 901.90, where the Organization flies BVLOS); Flight Reviewer rating (CAR 901.176) recommended.**
 **Designation Date:** March 2026
 **Reports To:** Accountable Executive
 **Alternate:** [Designated Deputy Chief Pilot when appointed]
@@ -767,7 +768,7 @@ The Chief Pilot must meet and maintain the following minimum qualifications:
 | RPAS Certificate | Valid Transport Canada Advanced RPAS Operator Certificate | TC Certificate |
 | Experience | Substantial operational RPAS experience across the Program's aircraft types and operation types | Program activity records |
 | Operational Experience | Sustained service as an operational Program RPAS pilot, sufficient for the Accountable Executive to have confidence in the appointment | Personnel records |
-| Scenario Endorsements | All Standard Scenario endorsements (STSC-003, STSC-004) | Endorsement records |
+| Scenario Endorsements | The Standard Scenario endorsements for the operations the Organization conducts | Endorsement records |
 | Trainer Status | Certified Program RPAS Trainer | Designation letter |
 | SMS Knowledge | Completed SMS training, demonstrated competency | Training records |
 | Regulatory Knowledge | Expert knowledge of CARs Part IX, Standard 922 | Assessment |
@@ -924,9 +925,9 @@ The Chief Pilot must escalate to the Accountable Executive when:
 | L1C | Level 1 Complex Pilot | TC Level 1 Complex certificate; Program BVLOS training complete |
 | Flight Reviewer | Program Flight Reviewer (internal) | Advanced or L1C level; Program instructor training; Chief Pilot appointment. Not a Transport Canada Flight Reviewer rating |
 
-### 5.4 Flight Reviewer
+### 5.8 Flight Reviewer
 
-#### 5.4.1 Current Designation
+#### 5.8.1 Current Designation
 
 | Item | Details |
 |------|---------|
@@ -934,7 +935,7 @@ The Chief Pilot must escalate to the Accountable Executive when:
 | Affiliation | Declared training provider per CAR 901.175 and Standard 921 |
 | Authorization Scope | All assessments, all endorsements |
 
-#### 5.4.2 Flight Reviewer Responsibilities
+#### 5.8.2 Flight Reviewer Responsibilities
 
 - Conduct initial qualification assessments
 - Conduct annual proficiency checks
@@ -942,7 +943,7 @@ The Chief Pilot must escalate to the Accountable Executive when:
 - Conduct currency restoration assessments
 - Issue aircraft type authorizations
 
-### 5.5 Chief Instructor Role
+### 5.9 Chief Instructor Role
 
 **Chief Instructor: appointed per Organization. Required credentials: Flight Reviewer rating (CAR 901.176); for Level 1 Complex ground school delivery, meets chief ground instructor requirements (CAR 901.183).**
 
@@ -952,7 +953,7 @@ Responsible for:
 - Instructor oversight
 - Regulatory compliance of training
 
-### 5.6 Currency and Participation
+### 5.10 Currency and Participation
 
 | Requirement | Standard |
 |-------------|----------|
@@ -971,7 +972,7 @@ Before any flight, the PIC confirms:
 
 > **A pilot who is not confident on the type or the operation does not fly it operationally until they have flown it with a trainer. Regulatory recency, once lapsed, is an absolute bar until restored.**
 
-### 5.7 Proficiency Check
+### 5.11 Proficiency Check
 
 Conducted when the Chief Pilot considers one useful, when a member returns after time away, and after any performance concern.
 
@@ -984,24 +985,24 @@ Conducted when the Chief Pilot considers one useful, when a member returns after
 | Normal operations | Flight |
 | Emergency response | Simulated |
 
-### 5.8 Examiner Standards
+### 5.12 Examiner Standards
 
-#### 5.8.1 STSC-003 Assessment
+#### 5.12.1 STSC-003 Assessment
 
 **Knowledge:**
 - STSC-003 requirements and limitations
 - Airspace regulations
-- ATC coordination procedures
+- Air traffic notification and any coordination the SFOC requires
 - Weather minimums
 
 **Practical:**
-- ATC coordination demonstration
+- Air traffic notification demonstration
 - VO positioning
 - High altitude operations
 - Traffic avoidance
 - Emergency descent
 
-#### 5.8.2 STSC-004 Assessment
+#### 5.12.2 STSC-004 Assessment
 
 **Knowledge:**
 - STSC-004 requirements
@@ -1016,13 +1017,13 @@ Conducted when the Chief Pilot considers one useful, when a member returns after
 - Simulated lost link response
 - RTH execution
 
-### 5.9 Pass Criteria
+### 5.13 Pass Criteria
 
 - All elements minimum score of 2
 - Overall average 3.0 or higher
 - No critical failures
 
-### 5.10 Failed Assessment
+### 5.14 Failed Assessment
 
 > Upon failed assessment: privileges suspended immediately, deficiencies documented, remedial training required, re-check minimum 7 days later.
 
@@ -1167,7 +1168,7 @@ This policy establishes insurance requirements and liability management procedur
 
 ### 8.2 Insurance Requirements (Program Policy)
 
-Per Canadian Aviation Regulations, operators must maintain liability insurance:
+Program policy: each Organization maintains liability insurance for its RPAS operations. Minimum coverage by aircraft weight:
 
 | MTOW Category | Minimum Coverage | the Program Recommended |
 |---------------|------------------|------------------|
@@ -1184,8 +1185,8 @@ Every aircraft in the Organization's register must be covered before it is opera
 
 | Aircraft | MTOM | Category | Minimum Required | Policy Actual |
 |----------|------|----------|------------------|---------------|
-| DJI M30T | 3.77 kg | 1-5 kg | $100,000 | [Policy Amount] |
-| DJI Matrice 4TD | 2.3 kg | 1-5 kg | $100,000 | [Policy Amount] |
+| DJI M30T | 4.07 kg | 1-5 kg | $100,000 | [Policy Amount] |
+| DJI Matrice 4TD | 2.09 kg | 1-5 kg | $100,000 | [Policy Amount] |
 | [Other registered aircraft] | [MTOM] | [Category] | [Per category] | [Policy Amount] |
 
 ### 8.4 Policy Scope Requirements
@@ -1396,6 +1397,7 @@ Signatures on file. Original signed document retained per Safety Manual 7 (Quali
 | 2026-08-12 | 2.1 | Regional scope wording; aircraft eligibility; loadmaster role and payload delivery added; competence-based progression and the four Program requirements; progression levels | Dustin Wales |
 | 2026-08-13 | 2.2 | Visual observer provisions apply to all operation types; old document IDs replaced with section references | Dustin Wales |
 | 2026-12-03 | 2.3 | Currency set at one drone task per year | Dustin Wales |
+| 2026-12-08 | 2.4 | Person Responsible for RPAS Maintenance replaces Maintenance Manager and may be any member trained to provide maintenance; third-party maintenance coordination added. Visual observer certificate above 400 ft AGL under an SFOC. Air traffic notification replaces ATC coordination in STSC-003 training and assessment. Chief Pilot credentials match the operations the Organization conducts. Insurance stated as Program policy. Citations corrected to CAR 901.219 and 901.223; aircraft weights corrected; sections renumbered (1.5, 2.9.1, 5.8 to 5.14) | Dustin Wales |
 
 **Document Author:** Dustin Wales
 
