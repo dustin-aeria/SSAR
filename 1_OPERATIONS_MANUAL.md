@@ -260,7 +260,7 @@ Progression is by demonstrated readiness rather than a flight count. Full detail
 
 Operations shall NOT proceed if ANY of the following conditions exist:
 
-- Weather breaches RPAS limitations; high wind warnings on Ground Control
+- Weather breaches the manufacturer's limits for the aircraft (wind, temperature, precipitation); high wind warnings on Ground Control
 - Operator fatigue or anxiety; unmanaged launch/land site contamination
 - Risk of conflict with any airspace user
 - Battery less than 90% full
@@ -579,7 +579,7 @@ Per CAR 900.01 the operational volume comprises the flight geography, the contin
 |-----------|---------|---------|
 | Visibility | 3 SM | - |
 | Ceiling | Clear of cloud | - |
-| Wind | - | 12 m/s sustained, 15 m/s gusts |
+| Wind | - | The manufacturer's limit for the aircraft, gusts included (12 m/s for the M30T and M4TD) |
 | Temperature | -20°C | +45°C |
 | Precipitation | None | - |
 
@@ -2058,7 +2058,7 @@ Signatures on file. Original signed document retained per Safety Manual 7 (Quali
 | 2026-08-12 | 2.1 | Regional scope wording; aircraft eligibility criteria replace the fixed model list; payload delivery added; competence-based progression replaces fixed timings and currency intervals; progression levels | Dustin Wales |
 | 2026-08-13 | 2.2 | Visual observer provisions apply to all operation types; old document IDs replaced with section references; concept of operations and flight profiles cover all SAR operation types | Dustin Wales |
 | 2026-11-23 | 2.3 | BVLOS requires Level 1 Complex; no BVLOS above 400 ft AGL; 2 km limit removed | Dustin Wales |
-| 2026-12-08 | 2.4 | SFOC provisions aligned with the STSC-003 application: order of authority, night flights, crew, altitude limit, 1500 ft buffer, air traffic notification, built-up areas. Accountable Executive, records and amendment procedure wording added. SAIL references, airspace notes and aircraft figures corrected. Sections renumbered | Dustin Wales |
+| 2026-12-08 | 2.4 | SFOC provisions aligned with the STSC-003 application: order of authority, night flights, crew, altitude limit, 1500 ft buffer, air traffic notification, built-up areas. Accountable Executive, records and amendment procedure wording added. SAIL references, airspace notes and aircraft figures corrected. Wind limits follow the manufacturer's limit. Sections renumbered | Dustin Wales |
 
 **Document Author:** Dustin Wales
 
