@@ -7213,7 +7213,7 @@ This section establishes pre-flight and post-flight inspection requirements for 
 #### 3.2.1 Environmental Assessment
 
 - Temperature: -20°C to 50°C
-- Wind: <15 m/s sustained
+- Wind: within the manufacturer's limit, 12 m/s, gusts included
 - Visibility adequate for operation
 
 #### 3.2.2 Aircraft Inspection
@@ -7238,7 +7238,7 @@ This section establishes pre-flight and post-flight inspection requirements for 
 #### 3.3.1 Environmental Assessment
 
 - Temperature: -20°C to 45°C
-- Wind: <12 m/s sustained
+- Wind: within the manufacturer's limit, 12 m/s, gusts included
 
 #### 3.3.2 Aircraft Inspection
 
@@ -8271,7 +8271,7 @@ Signatures on file. Original signed document retained per Safety Manual 7 (Quali
 | 2026-08-12 | 2.1 | Regional scope wording; aircraft eligibility; payload delivery maintenance, checklists and records added; fixed timings removed | Dustin Wales |
 | 2026-08-13 | 2.2 | Old document IDs replaced with section references | Dustin Wales |
 | 2026-11-23 | 2.3 | BVLOS checklist wording: Level 1 Complex required | Dustin Wales |
-| 2026-12-08 | 2.4 | Person Responsible for RPAS Maintenance appointed per Organization and may be any member trained to provide maintenance; third-party coordination and named maintenance roster added. STSC-003 checklist: SFOC verified, air traffic notified, certified visual observer, height limit set. Records: work instructions retained, modification details, registration records, 24-month retention. Servicing procedures identified. Aircraft figures corrected; Medium RPA section renumbered 1.8 | Dustin Wales |
+| 2026-12-08 | 2.4 | Person Responsible for RPAS Maintenance appointed per Organization and may be any member trained to provide maintenance; third-party coordination and named maintenance roster added. STSC-003 checklist: SFOC verified, air traffic notified, certified visual observer, height limit set. Records: work instructions retained, modification details, registration records, 24-month retention. Servicing procedures identified. Aircraft figures corrected; wind limits follow the manufacturer's limit; Medium RPA section renumbered 1.8 | Dustin Wales |
 
 **Document Author:** Dustin Wales
 
@@ -8396,8 +8396,8 @@ Complete within 2-3 minutes for urgent SAR deployment:
 
 | Parameter | GO | CAUTION | NO-GO |
 |-----------|-----|---------|-------|
-| Wind (sustained) | <10 m/s | 10-15 m/s | >15 m/s |
-| Gusts | <12 m/s | 12-18 m/s | >18 m/s |
+| Wind (sustained) | <10 m/s | 10-12 m/s | >12 m/s, or above the manufacturer's limit for the aircraft |
+| Gusts | <10 m/s | 10-12 m/s | >12 m/s, or above the manufacturer's limit for the aircraft |
 | Visibility | >5 km | 3-5 km | <3 km |
 | Ceiling | >500' AGL | 200-500' AGL | <200' AGL |
 | Precipitation | None | Light | Moderate/Heavy |
