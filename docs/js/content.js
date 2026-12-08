@@ -2107,7 +2107,7 @@ This manual consolidates the Program's earlier standalone policies, procedures, 
 
 | Document | SAF-MANUAL |
 |----------|------------|
-| Version | 2.4 |
+| Version | 2.5 |
 | Effective | December 2026 |
 | Review Date | August 2027 |
 | Regulatory Reference | CAR 901.219, Standard 922, JARUS SORA v2.5, ICAO Annex 19 |
@@ -2184,6 +2184,7 @@ The President / Chief (or designated executive) is the Accountable Executive.
 
 - **Responsibility:** The AE carries strict personal and financial accountability for the safety of the RPAS program
 - **Authority:** The AE has the final authority to ground the fleet, approve budgets for safety equipment, and authorize significant operational changes
+- **Resources:** The AE has control of the financial and human resources that the Program's operations need
 
 #### 1.2.5 Safety Manager
 
@@ -2236,6 +2237,8 @@ The RPAS Operations Manager acts as the Safety Manager, responsible for:
 | 06 | Maintenance overdue | 0% | >10% | Maintenance records |
 | 07 | Training currency | 100% | <90% | Training records |
 | 08 | Safety reports submitted | >1 per pilot/year | <0.5 | Report database |
+
+When an indicator reaches its alert threshold, or a safety objective is not met, the Chief Pilot opens a corrective action under Section 7.6 and reports it at the next safety performance review.
 
 #### 1.4.2 Safety Performance Review
 
@@ -2299,8 +2302,8 @@ The identity of any person submitting a safety report will be kept confidential 
 | Role | Person | Safety Responsibilities |
 |------|--------|------------------------|
 | Accountable Executive | Appointed per Organization (CAR 106.02, 901.218(2)) | Overall SMS accountability, resource allocation |
-| Chief Pilot | Appointed per Organization (Level 1 Complex certificate; Flight Reviewer rating recommended) | Day-to-day safety management, risk acceptance |
-| Safety Officer | [Designated] | Report management, hazard tracking, audits |
+| Chief Pilot | Appointed per Organization (holds the pilot certificate for the operations the Organization conducts; Flight Reviewer rating recommended) | Day-to-day safety management, risk acceptance |
+| Safety Officer | Appointed per Organization | Report management, hazard tracking, audits |
 | All Crew | All members | Hazard reporting, SOP compliance, safety focus |
 
 ---
@@ -2783,7 +2786,7 @@ This section provides the complete Specific Operations Risk Assessment (SORA) re
 ### 3.2 Document Scope
 
 - **Level 1 Complex BVLOS (Division VI, under RPOC):** BVLOS up to 400' AGL over sparsely populated areas
-- **STSC-003 (under valid SFOC):** VLOS operations above 400' AGL up to 1000' AGL
+- **STSC-003 (under valid SFOC):** VLOS operations above 400' AGL up to the SFOC altitude limit (1000' AGL maximum)
 - **STSC-004 (under valid SFOC):** BVLOS operations in sparsely populated areas by Level 1 Complex pilots
 - **Operation types:** Any operation supporting SAR activity, per Operations Manual 3.1. The assessments in this Section are driven by aircraft class, environment, and authority envelope rather than by mission type
 - **Aircraft:** Any RPAS meeting the eligibility criteria of Operations Manual Section 4.1, within the mass and speed class assumed by this assessment. DJI M30T and DJI Matrice 4TD are the current reference types
@@ -2817,7 +2820,7 @@ The Program applies the JARUS SORA v2.5 ten-step process, executed under the CAR
 | RPOC Number | [To be assigned] |
 | Accountable Executive | Appointed per Organization |
 | Chief Pilot | Appointed per Organization |
-| Contact | rpas@squamishsar.ca |
+| Contact | Per Organization |
 
 #### 3.4.2 Operation Type
 
@@ -2825,7 +2828,7 @@ The Program applies the JARUS SORA v2.5 ten-step process, executed under the CAR
 |-----------|----------|----------|
 | Operation Type | High Altitude VLOS | Low-Risk BVLOS |
 | Visibility | VLOS maintained | BVLOS permitted |
-| Max Altitude | 1000' AGL | 400' AGL |
+| Max Altitude | 1000' AGL or the lower SFOC limit | 400' AGL |
 | Population Density | Any (per ATC) | <25 people/km² |
 | Purpose | SAR Support | SAR Support |
 
@@ -2833,10 +2836,10 @@ The Program applies the JARUS SORA v2.5 ten-step process, executed under the CAR
 
 | Parameter | DJI M30T | DJI Matrice 4TD |
 |-----------|----------|-----------------|
-| MTOM | 3.77 kg | 2.3 kg |
+| MTOM | 4.07 kg | 2.09 kg |
 | Characteristic Dimension | 0.67 m (diagonal) | 0.62 m (diagonal) |
 | Max Speed | 23 m/s (82 km/h) | 21 m/s (76 km/h) |
-| Max Endurance | 41 minutes | 45 minutes |
+| Max Endurance | 41 minutes | 54 minutes |
 | C2 Link Range | 15 km | 20 km |
 | C2 Technology | OcuSync 3 Enterprise | O4 Enterprise |
 | DAA Capability | ADS-B In (AirSense) | ADS-B In (AirSense) |
@@ -2845,7 +2848,7 @@ The Program applies the JARUS SORA v2.5 ten-step process, executed under the CAR
 
 | Parameter | Value |
 |-----------|-------|
-| Geographic Bounds | N 49°30' to N 50°00', W 122°45' to W 123°30' |
+| Geographic Bounds | The Program region described in the Site Survey Master, Section 3 |
 | Terrain | Mountainous, heavily forested, coastal inlets |
 | Elevation Range | Sea level to 2,000m MSL |
 | Population Density | 3.1 people/km² (census avg excl. municipalities) |
@@ -2856,7 +2859,7 @@ The Program applies the JARUS SORA v2.5 ten-step process, executed under the CAR
 | Component | STSC-003 | STSC-004 |
 |-----------|----------|----------|
 | Flight Geography Lateral | Per mission plan | Per mission plan |
-| Flight Geography Vertical | Up to 1000' AGL | Up to 400' AGL |
+| Flight Geography Vertical | Up to 1000' AGL or the lower SFOC limit | Up to 400' AGL |
 | Contingency Volume Lateral | 50m buffer | 50m buffer |
 | Contingency Volume Vertical | 100' above/below | 50' above/below |
 | Ground Risk Buffer | 30m (1:1 glide) | 50m |
@@ -2935,7 +2938,7 @@ M2 (medium -1, high -2 per SORA v2.5 Table 5) is NOT APPLIED for the following d
 | Factor | Assessment |
 |--------|------------|
 | Airspace Classification | Class G transitioning to E above 700' AGL |
-| Altitude | Up to 1000' AGL |
+| Altitude | Up to 1000' AGL or the lower SFOC limit |
 | Proximity to Airports | Requires ATC coordination |
 | Traffic Density | Low-Moderate (potential VFR traffic) |
 | **Initial ARC** | **ARC-c** |
@@ -2977,7 +2980,7 @@ The Low TMPR for BVLOS is satisfied by visual observer detect and avoid conducte
 
 | Area | Classification | Risk | Buffer |
 |------|----------------|------|--------|
-| Corridor municipalities (Squamish, Whistler, Pemberton) | Populated | Higher | No operations over urban areas |
+| Corridor municipalities (Squamish, Whistler, Pemberton) | Populated | Higher | No SFOC flights over built-up areas; Basic and Advanced flights under the pilot certificate |
 | Highway 99 | Linear infrastructure | Moderate | 100m minimum lateral |
 | BC Rail Corridor | Linear infrastructure | Low | 50m minimum lateral |
 | Wilderness Areas | Sparsely populated | Low | Standard GRB applies |
@@ -3050,10 +3053,10 @@ Per SORA v2.5 Table 14, the following robustness levels apply at SAIL II. L = lo
 
 | Parameter | STSC-003 Requirement | the Program Compliance |
 |-----------|---------------------|-----------------|
-| Altitude | Above 400' AGL up to 1000' AGL | Controller limited |
+| Altitude | Above 400' AGL up to 1000' AGL, or the lower limit set by the SFOC or by nearby controlled airspace | Controller limited |
 | Visibility | VLOS maintained | Enhanced VOs for altitude |
-| ATC Coordination | Required per Standard 922 | Operations Manual 5 (Operating Authority) Section 3 |
-| Airspace | May include controlled | Coordination procedure |
+| ATS Coordination | Any the SFOC requires | Operations Manual 5.4.2 |
+| Airspace | Uncontrolled only; at least 2 NM horizontally and 1500 ft vertically from controlled airspace | Operations Manual 5.4.1; Site Survey Master 7 |
 | DAA | See and avoid maintained | VHF + ADS-B In + visual |
 
 **Additional Mitigations for High Altitude:**
@@ -3296,11 +3299,13 @@ The Program uses the JARUS SORA framework for systematic risk assessment:
 
 | Area | Population | Area (km²) | Density | Classification |
 |------|------------|------------|---------|----------------|
-| Squamish Municipality | 23,000 | 104 | 221/km² | Populated - Excluded |
-| Whistler Municipality | 13,000 | 161 | 81/km² | Populated - Excluded |
-| Village of Pemberton and environs | 3,400 | 49 | 69/km² | Populated - Excluded |
+| Squamish Municipality | 23,000 | 104 | 221/km² | Populated: built-up areas excluded for SFOC flights |
+| Whistler Municipality | 13,000 | 161 | 81/km² | Populated: built-up areas excluded for SFOC flights |
+| Village of Pemberton and environs | 3,400 | 49 | 69/km² | Populated: built-up areas excluded for SFOC flights |
 | Squamish, Cheakamus and Lillooet watersheds | <500 | 1,200 | <0.5/km² | Sparsely Populated - Approved |
 | Sea to Sky backcountry and alpine | <200 | 800 | <0.25/km² | Sparsely Populated - Approved |
+
+Built-up areas are excluded for flights under an SFOC. A built-up area is anywhere with infrastructure, housing, encampments, parking or anything else that indicates people or infrastructure at risk who are not part of the operation. Basic and Advanced flights are made in built-up areas under the pilot's certificate and its distance rules.
 | Coastal Inlets | <100 | 400 | <0.25/km² | Sparsely Populated - Approved |
 
 *Data source: Statistics Canada Census 2021, BC Stats, local knowledge.*
@@ -3449,15 +3454,6 @@ The Change Risk Assessment must address:
 10. **How will effectiveness be verified?** Monitoring plan
 
 #### 4.8.4 Change Approval Authority
-
-| Risk Level Introduced | Approval Authority | Additional Requirements |
-|----------------------|-------------------|------------------------|
-| Low | Chief Pilot | Document decision |
-| Medium | Chief Pilot + Safety Manager | Risk assessment documented |
-| High | Accountable Executive | Full change package, board notification if required |
-| Extreme | Not Approved | Change not permitted without significant redesign |
-
-#### 4.8.3 Change Approval Authority
 
 | Risk Level Introduced | Approval Authority | Additional Requirements |
 |----------------------|-------------------|------------------------|
@@ -3695,13 +3691,6 @@ Report to Operations Manager:
 
 ---
 
-### 6.8 Record Keeping
-
-- **Duration:** In compliance with CAR 901.49(2), records of the incident analysis and corrective actions must be retained for a minimum of 12 months from the date of creation
-- **Availability:** These records must be made available to the Minister of Transport upon request
-
----
-
 ## 7. Quality Assurance Program
 
 ### 7.1 Introduction
@@ -3738,6 +3727,10 @@ Each controlled document includes:
 - Review date
 - Approval signature
 - Revision history
+
+#### 7.3.3 Amendment Procedure
+
+A controlled document is amended when operations change or when it no longer meets the Canadian Aviation Regulations (CAR 901.217(2)). The amendment is approved, entered in the document's revision history and published to the Program site, which is the controlled copy. Members are told of each amendment when it is published (CAR 901.217(3)). The manuals are available to the Minister on request (CAR 901.217(4)).
 
 ### 7.4 Records Retention
 
@@ -3798,7 +3791,7 @@ Each controlled document includes:
 | TRN-02 | All pilots have valid TC certificates | 901.54-66 | [ ] | |
 | TRN-03 | Flight currency maintained (90-day) | 901.56 | [ ] | |
 | TRN-04 | Annual proficiency check completed | Training Manual | [ ] | |
-| TRN-05 | Standard Scenario endorsements current | 901.220 | [ ] | |
+| TRN-05 | Standard Scenario endorsements current | 901.219 | [ ] | |
 | TRN-06 | Training records complete and accessible | 901.223 | [ ] | |
 | TRN-07 | Trainers meet qualification requirements | Training Manual | [ ] | |
 | TRN-08 | Recurrency training completed on time | 901.219 | [ ] | |
@@ -3884,15 +3877,6 @@ Once per year, the Safety Manager (or an external auditor/peer from another SAR 
 | **Auditor Signature:** | _________________________ Date: _________ |
 | **AE Review:** | _________________________ Date: _________ |
 
-#### 7.5.4 Audit Findings Classification
-
-| Classification | Definition | Action Required | Timeline |
-|----------------|------------|-----------------|----------|
-| **Critical** | Immediate safety risk or regulatory violation | Stop operations, immediate corrective action | Immediate |
-| **Major** | Significant non-compliance affecting safety | Corrective action plan required | Within 30 days |
-| **Minor** | Minor non-compliance, low safety impact | Corrective action at next opportunity | Within 90 days |
-| **Observation** | Improvement opportunity, not non-compliance | Consider at next review | At discretion |
-
 ### 7.6 Corrective Action Process
 
 **Process:** IDENTIFY -> DOCUMENT -> CONTAIN -> INVESTIGATE -> CORRECT -> VERIFY -> CLOSE
@@ -3937,7 +3921,7 @@ The Full Management Review includes the results of the Annual Training Effective
 
 #### 7.9.1 Purpose
 
-Per SAIL IV OSO#24 requirements, the Program maintains a third-party audit program to provide independent verification of operations, safety management, and regulatory compliance. Third-party audits supplement internal quality assurance to ensure objectivity.
+Per SAIL II OSO#24 requirements, the Program maintains a third-party audit program to provide independent verification of operations, safety management, and regulatory compliance. Third-party audits supplement internal quality assurance to ensure objectivity.
 
 #### 7.9.2 Designated Third-Party Auditor
 
@@ -4061,6 +4045,7 @@ Signatures on file. Original signed document retained per Safety Manual 7 (Quali
 | 2026-08-13 | 2.2 | Visual observer provisions apply to all operation types; old document IDs replaced with section references | Dustin Wales |
 | 2026-11-23 | 2.3 | BVLOS requires Level 1 Complex; no BVLOS above 400 ft AGL | Dustin Wales |
 | 2026-12-03 | 2.4 | Training effectiveness review added to the audit checklist | Dustin Wales |
+| 2026-12-08 | 2.5 | STSC-003 provisions aligned with the application: altitude limit wording, uncontrolled airspace only, built-up areas excluded for SFOC flights only. Accountable Executive resources, missed safety targets and amendment procedure wording added. SAIL IV corrected to SAIL II; training citation corrected to CAR 901.219; aircraft figures corrected; Squamish-only entries generalized; three duplicated subsections removed | Dustin Wales |
 
 **Document Author:** Dustin Wales
 
