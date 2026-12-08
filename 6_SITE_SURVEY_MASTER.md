@@ -2,7 +2,7 @@
 
 | Document | SITE-SURVEY-MASTER |
 |----------|--------------------|
-| Version | 1.0 |
+| Version | 1.2 |
 | Effective | August 2026 |
 | Review | August 2027, or on change to airspace, boundaries, or participating organizations |
 | Regulatory Reference | CAR 901.27 (site survey); CAR 900.01 (operational volume); AC 903-001 Appendix G |
@@ -22,6 +22,7 @@
 7. [Airspace Awareness and Management](#7-airspace-awareness-and-management)
 8. [Emergency Preparedness](#8-emergency-preparedness)
 9. [Verification Register](#9-verification-register)
+10. [Revision History](#10-revision-history)
 
 ---
 
@@ -377,6 +378,16 @@ The following items require confirmation against primary sources before this sur
 | Whistler and Pemberton SAR boundary maps | 3.1, Appendix A | Obtain from each Organization and attach |
 | Municipal population and area figures | 5.1 | Confirm against latest census release |
 | Heli-ski and flight training operator contacts, central and northern corridors | 7.6 | Compile with each Organization |
+
+---
+
+## 10. Revision History
+
+| Date | Version | Description of Change | Approved By |
+|------|---------|----------------------|-------------|
+| 2026-08-11 | 1.0 | Created as a structured placeholder | Dustin Wales |
+| 2026-08-12 | 1.1 | Full regional survey covering the three sub-regions; launch and delivery site requirements added (3.5) | Dustin Wales |
+| 2026-08-13 | 1.2 | Flight profiles cover all SAR operation types | Dustin Wales |
 
 ---
 

@@ -6,8 +6,8 @@
 
 | Document | OPS-MANUAL |
 |----------|------------|
-| Version | 2.0 |
-| Effective | August 2026 |
+| Version | 2.3 |
+| Effective | November 2026 |
 | Review Date | August 2027 |
 | Regulatory Reference | CAR 901.217-901.223, Standard 922, STSC-003, STSC-004 |
 
@@ -2046,14 +2046,18 @@ Signatures on file. Original signed document retained per Safety Manual 7 (Quali
 
 | Date | Version | Description of Change | Approved By |
 |------|---------|----------------------|-------------|
-| 2026-03-09 | 1.0 | Initial consolidated Operations Manual | Dustin Wales |
+| 2026-03-09 | 1.0 | Complete revision: reformatted, moved online and rewritten for Level 1 Complex operations | Dustin Wales |
+| 2026-03-16 | 1.1 | Authorized pilots table filled in with certificate data | Dustin Wales |
+| 2026-03-20 | 1.2 | RPOC certificate details recorded; contact email updated | Dustin Wales |
+| 2026-03-26 | 1.3 | C3 link specification (8.9) and adverse conditions test protocol (10.8) added | Dustin Wales |
 | 2026-08-11 | 2.0 | Regulatory update (CARs Jan 2026, SORA v2.5); S2S rebrand; multi-organization generalization | Dustin Wales |
+| 2026-08-12 | 2.1 | Regional scope wording; aircraft eligibility criteria replace the fixed model list; payload delivery added; competence-based progression replaces fixed timings and currency intervals; progression levels | Dustin Wales |
+| 2026-08-13 | 2.2 | Visual observer provisions apply to all operation types; old document IDs replaced with section references; concept of operations and flight profiles cover all SAR operation types | Dustin Wales |
+| 2026-11-23 | 2.3 | BVLOS requires Level 1 Complex; no BVLOS above 400 ft AGL; 2 km limit removed | Dustin Wales |
 
 **Document Author:** Dustin Wales
 
 **Questions, updates, inquiries:** Dustin Wales, 604-849-2345
-| | | | |
-| | | | |
 
 ### Document History
 

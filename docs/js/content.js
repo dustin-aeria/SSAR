@@ -1,8 +1,8 @@
 // the Program RPOC Content Data
 // Full comprehensive content from all 5 consolidated manuals
-// Generated: 2026-03-09 | Updated: 2026-12-02 (Annual Training Effectiveness Review, Training Manual 10.6)
+// Generated: 2026-03-09 | Updated: 2026-12-08 (amendment logs rebuilt in every document)
 // The site reads its content from this file only. It mirrors the manual .md files in the repository.
-const RPOC_CONTENT_UPDATED = '2026-12-03T00:16:00Z';
+const RPOC_CONTENT_UPDATED = '2026-12-08T17:30:00Z';
 
 const RPOC_CONTENT = {
     operations: {
@@ -17,8 +17,8 @@ const RPOC_CONTENT = {
 
 | Document | OPS-MANUAL |
 |----------|------------|
-| Version | 2.0 |
-| Effective | August 2026 |
+| Version | 2.3 |
+| Effective | November 2026 |
 | Review Date | August 2027 |
 | Regulatory Reference | CAR 901.217-901.223, Standard 922, STSC-003, STSC-004 |
 
@@ -2057,14 +2057,18 @@ Signatures on file. Original signed document retained per Safety Manual 7 (Quali
 
 | Date | Version | Description of Change | Approved By |
 |------|---------|----------------------|-------------|
-| 2026-03-09 | 1.0 | Initial consolidated Operations Manual | Dustin Wales |
+| 2026-03-09 | 1.0 | Complete revision: reformatted, moved online and rewritten for Level 1 Complex operations | Dustin Wales |
+| 2026-03-16 | 1.1 | Authorized pilots table filled in with certificate data | Dustin Wales |
+| 2026-03-20 | 1.2 | RPOC certificate details recorded; contact email updated | Dustin Wales |
+| 2026-03-26 | 1.3 | C3 link specification (8.9) and adverse conditions test protocol (10.8) added | Dustin Wales |
 | 2026-08-11 | 2.0 | Regulatory update (CARs Jan 2026, SORA v2.5); S2S rebrand; multi-organization generalization | Dustin Wales |
+| 2026-08-12 | 2.1 | Regional scope wording; aircraft eligibility criteria replace the fixed model list; payload delivery added; competence-based progression replaces fixed timings and currency intervals; progression levels | Dustin Wales |
+| 2026-08-13 | 2.2 | Visual observer provisions apply to all operation types; old document IDs replaced with section references; concept of operations and flight profiles cover all SAR operation types | Dustin Wales |
+| 2026-11-23 | 2.3 | BVLOS requires Level 1 Complex; no BVLOS above 400 ft AGL; 2 km limit removed | Dustin Wales |
 
 **Document Author:** Dustin Wales
 
 **Questions, updates, inquiries:** Dustin Wales, 604-849-2345
-| | | | |
-| | | | |
 
 ### Document History
 
@@ -2092,8 +2096,8 @@ This manual consolidates the Program's earlier standalone policies, procedures, 
 
 | Document | SAF-MANUAL |
 |----------|------------|
-| Version | 2.0 |
-| Effective | August 2026 |
+| Version | 2.4 |
+| Effective | December 2026 |
 | Review Date | August 2027 |
 | Regulatory Reference | CAR 901.219, Standard 922, JARUS SORA v2.5, ICAO Annex 19 |
 
@@ -4038,14 +4042,18 @@ Signatures on file. Original signed document retained per Safety Manual 7 (Quali
 
 | Date | Version | Description of Change | Approved By |
 |------|---------|----------------------|-------------|
-| 2026-03-09 | 1.0 | Initial consolidated Safety & Emergency Manual | Dustin Wales |
+| 2026-03-09 | 1.0 | Complete revision: reformatted, moved online and rewritten for Level 1 Complex operations | Dustin Wales |
+| 2026-03-10 | 1.1 | Missing emergency procedures added | Dustin Wales |
+| 2026-03-26 | 1.2 | Third-party audit program added (7.9) | Dustin Wales |
 | 2026-08-11 | 2.0 | Regulatory update (CARs Jan 2026, SORA v2.5); S2S rebrand; multi-organization generalization | Dustin Wales |
+| 2026-08-12 | 2.1 | Regional scope wording; aircraft eligibility; payload delivery risk assessment added (3.11); competence-based progression wording | Dustin Wales |
+| 2026-08-13 | 2.2 | Visual observer provisions apply to all operation types; old document IDs replaced with section references | Dustin Wales |
+| 2026-11-23 | 2.3 | BVLOS requires Level 1 Complex; no BVLOS above 400 ft AGL | Dustin Wales |
+| 2026-12-03 | 2.4 | Training effectiveness review added to the audit checklist | Dustin Wales |
 
 **Document Author:** Dustin Wales
 
 **Questions, updates, inquiries:** Dustin Wales, 604-849-2345
-| | | | |
-| | | | |
 
 ### Document History
 
@@ -4072,8 +4080,8 @@ This manual consolidates the Program's earlier standalone policies, procedures, 
 
 | Document | PEQ-MANUAL |
 |----------|------------|
-| Version | 2.0 |
-| Effective | August 2026 |
+| Version | 2.3 |
+| Effective | December 2026 |
 | Review Date | August 2027 |
 | Regulatory Reference | CAR 901.217-901.220, Standard 922 |
 
@@ -5456,14 +5464,16 @@ Signatures on file. Original signed document retained per Safety Manual 7 (Quali
 
 | Date | Version | Description of Change | Approved By |
 |------|---------|----------------------|-------------|
-| 2026-03-09 | 1.0 | Initial consolidated People & Equipment Manual | Dustin Wales |
+| 2026-03-09 | 1.0 | Complete revision: reformatted, moved online and rewritten for Level 1 Complex operations | Dustin Wales |
+| 2026-03-26 | 1.1 | HMI evaluation criteria added | Dustin Wales |
 | 2026-08-11 | 2.0 | Regulatory update (CARs Jan 2026, SORA v2.5); S2S rebrand; multi-organization generalization | Dustin Wales |
+| 2026-08-12 | 2.1 | Regional scope wording; aircraft eligibility; loadmaster role and payload delivery added; competence-based progression and the four Program requirements; progression levels | Dustin Wales |
+| 2026-08-13 | 2.2 | Visual observer provisions apply to all operation types; old document IDs replaced with section references | Dustin Wales |
+| 2026-12-03 | 2.3 | Currency set at one drone task per year | Dustin Wales |
 
 **Document Author:** Dustin Wales
 
 **Questions, updates, inquiries:** Dustin Wales, 604-849-2345
-| | | | |
-| | | | |
 
 ### Document History
 
@@ -5490,8 +5500,8 @@ This manual consolidates the Program's earlier standalone policies, procedures, 
 
 | Document | TRN-MANUAL |
 |----------|------------|
-| Version | 2.0 |
-| Effective | August 2026 |
+| Version | 2.3 |
+| Effective | December 2026 |
 | Review Date | August 2027 |
 | Regulatory Reference | CAR 901.220, 901.56, 901.65, 901.66, Standard 922 |
 
@@ -6950,13 +6960,15 @@ Signatures on file. Original signed document retained per Safety Manual 7 (Quali
 
 | Date | Version | Description of Change | Approved By |
 |------|---------|----------------------|-------------|
-| 2026-03-09 | 1.0 | Initial Training Program Manual | Dustin Wales |
+| 2026-03-09 | 1.0 | Complete revision: reformatted, moved online and rewritten for Level 1 Complex operations | Dustin Wales |
 | 2026-08-11 | 2.0 | Regulatory update; S2S rebrand; Program Awareness Training added | Dustin Wales |
+| 2026-08-12 | 2.1 | Aircraft eligibility; payload delivery training added; competence-based progression replaces fixed timings and currency intervals; corridor training program replaces Section 11; progression levels | Dustin Wales |
+| 2026-08-13 | 2.2 | Visual observer qualification is Program training for all operation types (2.5.2, Section 6); old document IDs replaced with section references | Dustin Wales |
+| 2026-12-03 | 2.3 | Annual Training Effectiveness Review added (10.6); currency set at one drone task per year | Dustin Wales |
 
 **Document Author:** Dustin Wales
 
 **Questions, updates, inquiries:** Dustin Wales, 604-849-2345
-| | | | |
 
 ### Document History
 
@@ -6983,8 +6995,8 @@ This manual consolidates the Program's earlier standalone policies, procedures, 
 
 | Document | MNT-MANUAL |
 |----------|------------|
-| Version | 2.0 |
-| Effective | August 2026 |
+| Version | 2.3 |
+| Effective | November 2026 |
 | Review Date | August 2027 |
 | Regulatory Reference | CAR 901.221, Standard 922 |
 
@@ -8242,14 +8254,15 @@ Signatures on file. Original signed document retained per Safety Manual 7 (Quali
 
 | Date | Version | Description of Change | Approved By |
 |------|---------|----------------------|-------------|
-| 2026-03-09 | 1.0 | Initial consolidated Forms & Maintenance Manual | Dustin Wales |
+| 2026-03-09 | 1.0 | Complete revision: reformatted, moved online and rewritten for Level 1 Complex operations | Dustin Wales |
 | 2026-08-11 | 2.0 | Regulatory update (CARs Jan 2026, SORA v2.5); S2S rebrand; multi-organization generalization | Dustin Wales |
+| 2026-08-12 | 2.1 | Regional scope wording; aircraft eligibility; payload delivery maintenance, checklists and records added; fixed timings removed | Dustin Wales |
+| 2026-08-13 | 2.2 | Old document IDs replaced with section references | Dustin Wales |
+| 2026-11-23 | 2.3 | BVLOS checklist wording: Level 1 Complex required | Dustin Wales |
 
 **Document Author:** Dustin Wales
 
 **Questions, updates, inquiries:** Dustin Wales, 604-849-2345
-| | | | |
-| | | | |
 
 ### Document History
 
@@ -8443,6 +8456,7 @@ Complete within 2-3 minutes for urgent SAR deployment:
 10. [Equipment Maintenance Schedule](#10-equipment-maintenance-schedule)
 11. [Reporting Requirements](#11-reporting-requirements)
 12. [Record Retention](#12-record-retention)
+13. [Revision History](#13-revision-history)
 
 ---
 
@@ -8923,6 +8937,15 @@ This section provides a comprehensive tracking system for all RPOC compliance ob
 
 ---
 
+## 13. Revision History
+
+| Date | Version | Description of Change | Approved By |
+|------|---------|----------------------|-------------|
+| 2026-03-10 | 1.0 | Created | Dustin Wales |
+| 2026-08-11 | 2.0 | Regulatory update; S2S rebrand; multi-organization generalization | Dustin Wales |
+
+---
+
 > **Note:** This compliance tracker should be reviewed and updated at each Management Review. The Chief Pilot is responsible for maintaining overall compliance status.
 
 ---
@@ -8939,7 +8962,7 @@ This section provides a comprehensive tracking system for all RPOC compliance ob
 
 | Document | SITE-SURVEY-MASTER |
 |----------|--------------------|
-| Version | 1.0 |
+| Version | 1.2 |
 | Effective | August 2026 |
 | Review | August 2027, or on change to airspace, boundaries, or participating organizations |
 | Regulatory Reference | CAR 901.27 (site survey); CAR 900.01 (operational volume); AC 903-001 Appendix G |
@@ -8959,6 +8982,7 @@ This section provides a comprehensive tracking system for all RPOC compliance ob
 7. [Airspace Awareness and Management](#7-airspace-awareness-and-management)
 8. [Emergency Preparedness](#8-emergency-preparedness)
 9. [Verification Register](#9-verification-register)
+10. [Revision History](#10-revision-history)
 
 ---
 
@@ -9314,6 +9338,16 @@ The following items require confirmation against primary sources before this sur
 | Whistler and Pemberton SAR boundary maps | 3.1, Appendix A | Obtain from each Organization and attach |
 | Municipal population and area figures | 5.1 | Confirm against latest census release |
 | Heli-ski and flight training operator contacts, central and northern corridors | 7.6 | Compile with each Organization |
+
+---
+
+## 10. Revision History
+
+| Date | Version | Description of Change | Approved By |
+|------|---------|----------------------|-------------|
+| 2026-08-11 | 1.0 | Created as a structured placeholder | Dustin Wales |
+| 2026-08-12 | 1.1 | Full regional survey covering the three sub-regions; launch and delivery site requirements added (3.5) | Dustin Wales |
+| 2026-08-13 | 1.2 | Flight profiles cover all SAR operation types | Dustin Wales |
 
 ---
 

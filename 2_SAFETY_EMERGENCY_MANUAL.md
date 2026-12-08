@@ -6,8 +6,8 @@
 
 | Document | SAF-MANUAL |
 |----------|------------|
-| Version | 2.0 |
-| Effective | August 2026 |
+| Version | 2.4 |
+| Effective | December 2026 |
 | Review Date | August 2027 |
 | Regulatory Reference | CAR 901.219, Standard 922, JARUS SORA v2.5, ICAO Annex 19 |
 
@@ -1952,14 +1952,18 @@ Signatures on file. Original signed document retained per Safety Manual 7 (Quali
 
 | Date | Version | Description of Change | Approved By |
 |------|---------|----------------------|-------------|
-| 2026-03-09 | 1.0 | Initial consolidated Safety & Emergency Manual | Dustin Wales |
+| 2026-03-09 | 1.0 | Complete revision: reformatted, moved online and rewritten for Level 1 Complex operations | Dustin Wales |
+| 2026-03-10 | 1.1 | Missing emergency procedures added | Dustin Wales |
+| 2026-03-26 | 1.2 | Third-party audit program added (7.9) | Dustin Wales |
 | 2026-08-11 | 2.0 | Regulatory update (CARs Jan 2026, SORA v2.5); S2S rebrand; multi-organization generalization | Dustin Wales |
+| 2026-08-12 | 2.1 | Regional scope wording; aircraft eligibility; payload delivery risk assessment added (3.11); competence-based progression wording | Dustin Wales |
+| 2026-08-13 | 2.2 | Visual observer provisions apply to all operation types; old document IDs replaced with section references | Dustin Wales |
+| 2026-11-23 | 2.3 | BVLOS requires Level 1 Complex; no BVLOS above 400 ft AGL | Dustin Wales |
+| 2026-12-03 | 2.4 | Training effectiveness review added to the audit checklist | Dustin Wales |
 
 **Document Author:** Dustin Wales
 
 **Questions, updates, inquiries:** Dustin Wales, 604-849-2345
-| | | | |
-| | | | |
 
 ### Document History
 

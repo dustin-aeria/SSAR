@@ -6,8 +6,8 @@
 
 | Document | TRN-MANUAL |
 |----------|------------|
-| Version | 2.0 |
-| Effective | August 2026 |
+| Version | 2.3 |
+| Effective | December 2026 |
 | Review Date | August 2027 |
 | Regulatory Reference | CAR 901.220, 901.56, 901.65, 901.66, Standard 922 |
 
@@ -1466,13 +1466,15 @@ Signatures on file. Original signed document retained per Safety Manual 7 (Quali
 
 | Date | Version | Description of Change | Approved By |
 |------|---------|----------------------|-------------|
-| 2026-03-09 | 1.0 | Initial Training Program Manual | Dustin Wales |
+| 2026-03-09 | 1.0 | Complete revision: reformatted, moved online and rewritten for Level 1 Complex operations | Dustin Wales |
 | 2026-08-11 | 2.0 | Regulatory update; S2S rebrand; Program Awareness Training added | Dustin Wales |
+| 2026-08-12 | 2.1 | Aircraft eligibility; payload delivery training added; competence-based progression replaces fixed timings and currency intervals; corridor training program replaces Section 11; progression levels | Dustin Wales |
+| 2026-08-13 | 2.2 | Visual observer qualification is Program training for all operation types (2.5.2, Section 6); old document IDs replaced with section references | Dustin Wales |
+| 2026-12-03 | 2.3 | Annual Training Effectiveness Review added (10.6); currency set at one drone task per year | Dustin Wales |
 
 **Document Author:** Dustin Wales
 
 **Questions, updates, inquiries:** Dustin Wales, 604-849-2345
-| | | | |
 
 ### Document History
 
