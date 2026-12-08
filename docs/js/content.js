@@ -8989,8 +8989,8 @@ This section provides a comprehensive tracking system for all RPOC compliance ob
 
 | Document | SITE-SURVEY-MASTER |
 |----------|--------------------|
-| Version | 1.2 |
-| Effective | August 2026 |
+| Version | 1.3 |
+| Effective | December 2026 |
 | Review | August 2027, or on change to airspace, boundaries, or participating organizations |
 | Regulatory Reference | CAR 901.27 (site survey); CAR 900.01 (operational volume); AC 903-001 Appendix G |
 | Author | Dustin Wales |
@@ -9064,7 +9064,7 @@ The Program conducts any RPAS operation that supports SAR activity. The profiles
 
 ### 3.1 Operational Boundaries
 
-The Program region comprises the combined SAR jurisdictions of the participating organizations, **with the exception of areas within municipalities**, which are excluded from operations. Each Organization's boundary map is maintained by that Organization and attached at Appendix A.
+The Program region comprises the combined SAR jurisdictions of the participating organizations. **Built-up areas are excluded for flights under an SFOC.** A built-up area is anywhere with infrastructure, housing, encampments, parking or anything else that indicates people or infrastructure at risk who are not part of the operation. Basic and Advanced flights are made in built-up areas under the pilot's certificate and its distance rules. Each Organization's boundary map is maintained by that Organization and attached at Appendix A.
 
 | Sub-Region | Boundary Notes |
 |------------|----------------|
@@ -9184,13 +9184,13 @@ The following hazards are present within the region. Controls listed are minimum
 
 ### 5.1 Population Density
 
-The region is best defined by the population census district of the Squamish-Lillooet Regional District, which has a population density of **3.1 people per square kilometre**. That figure includes the four population centres within the district (Squamish, Whistler, Pemberton, and Lillooet). Municipalities are excluded from Program operations, so the effective density in the operating area is lower still.
+The region is best defined by the population census district of the Squamish-Lillooet Regional District, which has a population density of **3.1 people per square kilometre**. That figure includes the four population centres within the district (Squamish, Whistler, Pemberton, and Lillooet). Built-up areas are excluded for flights under an SFOC (Section 3.1), so the effective density for those flights is lower still.
 
 | Area | Approx. Population | Approx. Area | Density | Classification (CAR 900.01) |
 |------|--------------------|--------------|---------|------------------------------|
-| District of Squamish | 23,000 | 104 km² | 221/km² | Populated, excluded |
-| Resort Municipality of Whistler | 13,000 | 161 km² | 81/km² | Populated, excluded |
-| Village of Pemberton and environs | 3,400 | 49 km² | 69/km² | Populated, excluded |
+| District of Squamish | 23,000 | 104 km² | 221/km² | Populated; built-up areas excluded for SFOC flights |
+| Resort Municipality of Whistler | 13,000 | 161 km² | 81/km² | Populated; built-up areas excluded for SFOC flights |
+| Village of Pemberton and environs | 3,400 | 49 km² | 69/km² | Populated; built-up areas excluded for SFOC flights |
 | Squamish, Elaho and Cheakamus watersheds | <500 | 1,200 km² | <0.5/km² | Sparsely populated, approved |
 | Sea to Sky backcountry and alpine | <200 | 800 km² | <0.25/km² | Sparsely populated, approved |
 | Northern corridor backcountry (Lillooet, Birkenhead, Hurley, Duffey) | <200 | 1,500 km² | <0.15/km² | Sparsely populated, approved |
@@ -9259,7 +9259,7 @@ BVLOS operations maintain at least 5 NM from any aerodrome listed in the Canada 
 | Squamish Municipal | CYSE | Airport | 122.8 | 604-892-5217 | Squamish, southern corridor |
 | Whistler/Green Lake | CAE5 | Water aerodrome | [Verify in WAS] | 604-932-6615 | Whistler, central corridor; elevation 2,100 ft |
 | Whistler Municipal Heliport | CBE9 | Heliport | 123.05 | 604-938-1700 | 3.7 NM north of Whistler village, central corridor |
-| Pemberton Regional | CYPS | Airport | [Verify in CFS] | 604-938-1700 | 5 NM south southeast of Pemberton; elevation 670 ft; runway 6/24; no tower, no lighting, no navaids |
+| Pemberton Regional | CYPS | Airport | [Verify in CFS] | [To be added] | 5 NM south southeast of Pemberton; elevation 670 ft; runway 6/24; no tower, no lighting, no navaids |
 
 Hospital and helipad landing sites at Squamish General Hospital, Whistler Health Care Centre, and Pemberton Health Centre receive medevac traffic and are treated as active landing sites.
 
@@ -9271,15 +9271,24 @@ Hospital and helipad landing sites at Squamish General Hospital, Whistler Health
 | Furry Creek to the northern boundary of Squamish | Class C | 8,501 ft to 9,500 ft MSL | S2 |
 | Northern boundary of Squamish to Cloudburst Mountain and Garibaldi Lake | Class E | 700 ft AGL to 9,500 ft MSL | S3 |
 | North of Garibaldi Lake to Daisy Lake | Class C | 9,501 ft to 12,500 ft MSL | S4 |
-| Central and northern corridors north of Daisy Lake | Predominantly Class G below the Class E en route structure | [Verify current VNC and NAV Drone before operations] | S5 |
+| Central and northern corridors north of Daisy Lake | Class G. No controlled airspace is charted over the Whistler valley or Pemberton at Program altitudes (NAV Drone and ForeFlight, checked 2026-12-04) | See Class F areas below | S5 |
 
 Terminal navigation area structures exist north of Squamish. Airspace classes and floors are verified on the current VNC and in NAV Drone as part of pre-flight planning for every operation; the table above is a planning reference, not a substitute for that check.
+
+SFOC flights above 400 ft AGL are not available beneath the Class E that starts at 700 ft AGL (S3): the 1500 ft vertical buffer from controlled airspace cannot be met there.
+
+**Class F airspace** (Designated Airspace Handbook, edition effective 2026-09-03; confirm in the current edition):
+
+| Area | Limits | Active | Notes |
+|------|--------|--------|-------|
+| CYR172 Whistler (restricted) | Surface to 6,000 ft | Continuous | User and controlling agency: Whistler Blackcomb Holdings Inc., 604-938-7208. No flight without the agency's authorization, except medical, police and military aircraft on official duty. Program flights stay out unless the Organization holds that authorization |
+| CYA116(H) Pemberton (advisory, hang gliding) | Surface to 10,000 ft | Continuous daylight | Class G rules apply when active. Expect hang gliders and paragliders |
 
 ### 7.3 NOTAMs and Known Routes
 
 There are no relevant NOTAMs as of the date of this survey. NOTAMs are monitored up to and including the day of the operation, with particular attention to wildfire restrictions, which are common in the region in summer and may establish restricted airspace at short notice.
 
-Known airway crossings over the southern corridor are **V321 at 11,000 feet** north/south and **T606 at 10,500 feet** northeast/southwest. Airway and route structures over the central and northern corridors are verified on the current VNC.
+Known airway crossings over the southern corridor are **V321 at 11,000 feet** north/south and **T606 at 10,500 feet** northeast/southwest. Over the central and northern corridors, RNAV route **T618** passes Whistler toward Pemberton (minimum en route altitude 12,000 feet north of GABAL), **T610** crosses east to west just south of Whistler Mountain (11,000 feet) and **T629** runs north to south to the east (10,200 feet), as charted in ForeFlight on 2026-12-04. These routes are identified for crew awareness; the Program does not treat them as altitude limits. Routes are checked on the current chart before a flight above 400 ft AGL.
 
 ### 7.4 Airspace Management by Sub-Region
 
@@ -9308,7 +9317,7 @@ Known airway crossings over the southern corridor are **V321 at 11,000 feet** no
 | Black Tusk Helicopter | Southern corridor | 604-898-4800 |
 | Whistler Municipal Heliport (managed by Blackcomb Helicopters) | Central corridor | 604-938-1700 |
 | Whistler Air (Green Lake) | Central corridor | 604-932-6615 |
-| Pemberton Regional Airport | Northern corridor | 604-938-1700 |
+| Pemberton Regional Airport | Northern corridor | [To be added] |
 | Vancouver FIC (flight information) | All | 1-866-WXBRIEF |
 
 Each Organization maintains current contacts for the heli-ski, flight training, and industrial operators active in its own area and reviews them seasonally.
@@ -9360,8 +9369,9 @@ The following items require confirmation against primary sources before this sur
 |------|---------|-----------------|
 | CYPS radio frequency (ATF/MF) | 7.1 | Confirm in the current Canada Flight Supplement |
 | CAE5 Green Lake radio frequency | 7.1 | Confirm in the current Water Aerodrome Supplement |
-| Airspace classes and floors north of Daisy Lake | 7.2 | Confirm on the current VNC and in NAV Drone |
-| Airway and route structure over central and northern corridors | 7.3 | Confirm on the current VNC |
+| CYR172 and CYA116(H) limits | 7.2 | Confirm in the current Designated Airspace Handbook (entered from the edition effective 2026-09-03) |
+| V321 and T606 over the southern corridor | 7.3 | Confirm on the current chart |
+| Pemberton Regional contact number | 7.1, 7.6 | Organization to add |
 | Whistler and Pemberton SAR boundary maps | 3.1, Appendix A | Obtain from each Organization and attach |
 | Municipal population and area figures | 5.1 | Confirm against latest census release |
 | Heli-ski and flight training operator contacts, central and northern corridors | 7.6 | Compile with each Organization |
@@ -9375,6 +9385,7 @@ The following items require confirmation against primary sources before this sur
 | 2026-08-11 | 1.0 | Created as a structured placeholder | Dustin Wales |
 | 2026-08-12 | 1.1 | Full regional survey covering the three sub-regions; launch and delivery site requirements added (3.5) | Dustin Wales |
 | 2026-08-13 | 1.2 | Flight profiles cover all SAR operation types | Dustin Wales |
+| 2026-12-08 | 1.3 | Built-up areas excluded for SFOC flights only, with definition. Class F areas CYR172 and CYA116(H) added. IFR routes T618, T610 and T629 identified. Airspace north of Daisy Lake confirmed on NAV Drone and ForeFlight. Pemberton Regional contact cleared for the Organization to add. Verification register updated | Dustin Wales |
 
 ---
 
