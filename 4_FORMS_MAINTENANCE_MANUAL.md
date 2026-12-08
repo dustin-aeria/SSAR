@@ -6,8 +6,8 @@
 
 | Document | MNT-MANUAL |
 |----------|------------|
-| Version | 2.3 |
-| Effective | November 2026 |
+| Version | 2.4 |
+| Effective | December 2026 |
 | Review Date | August 2027 |
 | Regulatory Reference | CAR 901.221, Standard 922 |
 
@@ -42,16 +42,18 @@ The following are the current reference types, documented in detail in this manu
 
 | Aircraft | MTOM | Max Flight | Op. Temp | IP Rating |
 |----------|------|------------|----------|-----------|
-| DJI M30T | 3.77 kg | 41 minutes | -20°C to 50°C | IP55 |
-| DJI Matrice 4TD | 2.3 kg | 42 minutes | -20°C to 45°C | IP54 |
+| DJI M30T | 4.07 kg | 41 minutes | -20°C to 50°C | IP55 |
+| DJI Matrice 4TD | 2.09 kg | 54 minutes | -20°C to 45°C | IP54 |
 
 For any other registered aircraft, the equivalent specifications, pre-flight inspection, checklist, battery care, and firmware procedures are taken from that aircraft's flight manual and filed in the Organization's aircraft register in the same format used below.
 
 ### 1.3 Maintenance Organization
 
-| Accountable Executive | Chief Pilot | RPAS Pilots | DJI Authorized Service |
+| Accountable Executive | Person Responsible for RPAS Maintenance | RPAS Pilots | DJI Authorized Service |
 |----------------------|-------------|-------------|------------------------|
-| Appointed per Organization | Person Responsible for RPAS Maintenance (CAR 901.220) | Pre/Post Flight | Complex Repairs |
+| Appointed per Organization | Appointed per Organization (CAR 901.220) | Pre/Post Flight | Complex Repairs |
+
+The Person Responsible for RPAS Maintenance may be any member trained to provide maintenance under the Program, and may be the Chief Pilot. The role plans and oversees RPAS maintenance and coordinates arrangements with third-party maintenance providers, including the manufacturer's authorized service (CAR 901.220).
 
 ### 1.4 Scheduled Maintenance
 
@@ -76,7 +78,9 @@ For any other registered aircraft, the equivalent specifications, pre-flight ins
 | Level | Authorization | Tasks |
 |-------|---------------|-------|
 | Level 1 | All the Program pilots | Pre/post-flight, propellers, batteries |
-| Level 2 | Chief Pilot authorized | Firmware, calibration, return to service |
+| Level 2 | Person Responsible for RPAS Maintenance, or a member they authorize | Firmware, calibration, return to service |
+
+Each Organization lists by name, in its maintenance roster, every member authorized at each level (CAR 901.221).
 
 ### 1.7 Records Retention
 
@@ -90,7 +94,7 @@ For any other registered aircraft, the equivalent specifications, pre-flight ins
 ---
 
 
-### 1.6 Medium RPA in the Maintenance Program
+### 1.8 Medium RPA in the Maintenance Program
 
 > **STATUS: PROVISIONAL.** Payload delivery is documented but not yet authorized for operational use. See Operations Manual Section 13.
 
@@ -106,7 +110,7 @@ Medium RPA are entered in the Organization's aircraft register and maintained un
 | Battery handling, charging, storage, and retirement | Manufacturer's documentation, adapted from the small-fleet procedures of Section 5 |
 | Mandatory actions | Manufacturer notifications under CAR 901.200(b) |
 
-#### 1.6.1 Medium RPA Pre-Flight Inspection (additional items)
+#### 1.8.1 Medium RPA Pre-Flight Inspection (additional items)
 
 - [ ] Arms fully unfolded and locked; arm-lock warning clear in the control application
 - [ ] Propellers unfolded, undamaged, and secure; no delamination at the blade roots
@@ -119,7 +123,7 @@ Medium RPA are entered in the Organization's aircraft register and maintained un
 - [ ] Obstacle sensing and positioning systems report serviceable
 - [ ] Registration number clearly visible (CAR 900.14)
 
-#### 1.6.2 Payload Delivery Load Card
+#### 1.8.2 Payload Delivery Load Card
 
 Completed by the Loadmaster before every delivery.
 
@@ -138,7 +142,7 @@ Completed by the Loadmaster before every delivery.
 | Loadmaster signature | |
 | PIC acknowledgement of stated weight | |
 
-#### 1.6.3 Delivery Sequence Callouts
+#### 1.8.3 Delivery Sequence Callouts
 
 | Call | By | Response |
 |------|----|----------|
@@ -150,7 +154,7 @@ Completed by the Loadmaster before every delivery.
 | "DESCEND, DESCEND, DESCEND" | Any crew member | PIC executes emergency descent |
 | "ABORT" | Any crew member | PIC discontinues the delivery |
 
-#### 1.6.4 Delivery Log
+#### 1.8.4 Delivery Log
 
 Retained 12 months per CAR 901.223(1)(a); associated maintenance records 24 months per 901.223(1)(e).
 
@@ -181,11 +185,11 @@ Specifications for the reference types follow. Specifications for any other regi
 
 | Specification | Value |
 |---------------|-------|
-| Maximum Takeoff Weight | 3770g |
+| Maximum Takeoff Weight | 4069 g (3770 g with two batteries, no added payload) |
 | Maximum Flight Time | 41 minutes |
 | Maximum Speed | 23 m/s (S mode) |
 | Operating Temperature | -20°C to 50°C |
-| Wind Resistance | 15 m/s |
+| Wind Resistance | 12 m/s |
 | Transmission Range | 15 km (O3 Enterprise) |
 | Battery Type | TB30 (5880 mAh) |
 | Payload Cameras | Wide, Zoom, Thermal, Laser |
@@ -197,8 +201,8 @@ Specifications for the reference types follow. Specifications for any other regi
 
 | Specification | Value |
 |---------------|-------|
-| Maximum Takeoff Weight | 2145g |
-| Maximum Flight Time | 45 minutes |
+| Maximum Takeoff Weight | 2090 g |
+| Maximum Flight Time | 54 minutes (47 minutes hover) |
 | Maximum Speed | 21 m/s (S mode) |
 | Operating Temperature | -20°C to 45°C |
 | Wind Resistance | 12 m/s |
@@ -222,7 +226,7 @@ This section establishes pre-flight and post-flight inspection requirements for 
 #### 3.2.1 Environmental Assessment
 
 - Temperature: -20°C to 50°C
-- Wind: <15 m/s sustained
+- Wind: within the manufacturer's limit, 12 m/s, gusts included
 - Visibility adequate for operation
 
 #### 3.2.2 Aircraft Inspection
@@ -247,7 +251,7 @@ This section establishes pre-flight and post-flight inspection requirements for 
 #### 3.3.1 Environmental Assessment
 
 - Temperature: -20°C to 45°C
-- Wind: <12 m/s sustained
+- Wind: within the manufacturer's limit, 12 m/s, gusts included
 
 #### 3.3.2 Aircraft Inspection
 
@@ -353,12 +357,14 @@ When RTK required:
 
 | Item | Check | Initial |
 |------|-------|---------|
-| STSC-003 declaration verified current | [ ] | |
-| ATC notification completed (1-800-NAVCAN) | [ ] | |
-| Flight notification number recorded | [ ] | |
+| SFOC verified current; pilot granted privileges under it | [ ] | |
+| Local air traffic notified; any coordination the SFOC requires completed | [ ] | |
+| Notification recorded in the flight record | [ ] | |
+| Visual observer holds an RPA pilot certificate | [ ] | |
 | Airspace chart reviewed for traffic | [ ] | |
 | Ceiling/visibility meets STSC-003 requirements | [ ] | |
-| Maximum altitude determined and briefed | [ ] | |
+| Maximum altitude determined and briefed (1000' AGL, or the lower limit set by the SFOC or by nearby controlled airspace) | [ ] | |
+| Height limit and return-to-home altitude set in the controller and checked | [ ] | |
 | Visual reference altitude limit identified | [ ] | |
 | Traffic scan procedures briefed | [ ] | |
 | Emergency descent procedure reviewed | [ ] | |
@@ -422,6 +428,8 @@ When RTK required:
 | Motor start test completed | [ ] | |
 
 ### 4.7 Battery Swap Procedures (Hot/Cold Turnaround)
+
+This section and Section 5 are the Program's RPAS servicing procedures (CAR 901.221).
 
 #### 4.7.1 Hot Turnaround (Immediate Re-launch)
 
@@ -616,7 +624,7 @@ For use during Hot Turnaround battery swaps when full pre-flight was completed e
 #### Usage
 
 - Follow same operational guidelines as TB30
-- Note slightly lower wind resistance (12 m/s vs 15 m/s)
+- Wind resistance is 12 m/s, the same as the M30T
 
 ### 5.5 Battery Health Tracking
 
@@ -1128,11 +1136,11 @@ The following defects require immediate grounding - NO FLIGHT PERMITTED:
 | 2 | **ASSESS** defect category using 7.2.1 criteria | PIC | Immediately |
 | 3 | **DOCUMENT** defect on Defect Report Form (7.2.6) | PIC | Before leaving site |
 | 4 | **TAG** aircraft with appropriate status tag | PIC | Immediately |
-| 5 | **NOTIFY** Chief Pilot/Maintenance Manager | PIC | Within 2 hours |
+| 5 | **NOTIFY** Chief Pilot and Person Responsible for RPAS Maintenance | PIC | Within 2 hours |
 | 6 | **LOG** defect in Aircraft Technical Log | Chief Pilot | Within 24 hours |
-| 7 | **PLAN** repair/resolution | Maintenance Manager | Per category timeline |
+| 7 | **PLAN** repair/resolution | Person Responsible for RPAS Maintenance | Per category timeline |
 | 8 | **REPAIR** execute repair or send for service | Authorized personnel | Per category timeline |
-| 9 | **TEST** conduct functional test after repair | Maintenance Manager | After repair |
+| 9 | **TEST** conduct functional test after repair | Person Responsible for RPAS Maintenance | After repair |
 | 10 | **RELEASE** document return to service | Chief Pilot | After successful test |
 
 #### 8.2.5 Equipment Status Tags
@@ -1213,6 +1221,8 @@ If the same or similar defect occurs three or more times:
 | | | | | | |
 | | | | | | |
 
+Instructions provided to complete maintenance work (manufacturer's manuals, service bulletins, repair instructions) are retained with the record of that work (CAR 901.223).
+
 ### 8.4 Aircraft Technical Log
 
 Each aircraft maintains a Technical Log containing:
@@ -1224,7 +1234,7 @@ Each aircraft maintains a Technical Log containing:
 | Maintenance History | All scheduled and unscheduled maintenance | After each action |
 | Defect History | All defects recorded and resolved | As they occur |
 | Component Tracking | Propeller hours, motor hours, battery cycles | After each flight |
-| Modification Record | Any modifications or configuration changes | As performed |
+| Modification Record | Any modifications or configuration changes, with the manufacturer, model and a description of each part or piece of equipment installed | As performed |
 | Inspection Record | Results of all inspections | After each inspection |
 | Return to Service | All RTS authorizations | After each RTS |
 
@@ -1239,13 +1249,17 @@ Each aircraft maintains a Technical Log containing:
 | Maintenance Actions | 2 years minimum | Digital + paper backup |
 | Return to Service Records | Life of aircraft | With Technical Log |
 | Firmware Update Records | Life of aircraft | Digital log |
+| Registration Records | Life of aircraft + 2 years | With Technical Log |
+| Work Instructions | With the maintenance record they were used for | With Technical Log |
+
+Registration and maintenance records are kept for at least 24 months, and flight, personnel and training records for at least 12 months (CAR 901.223). Records are made available to the Minister on request.
 
 ### 8.6 Maintenance Signatory Authority
 
 | Maintenance Level | Authorization | Return to Service Authority |
 |-------------------|---------------|-----------------------------|
 | Level 1 | All the Program pilots | Pre/post-flight, propellers, batteries - PIC may RTS |
-| Level 2 | Chief Pilot authorized | Firmware, calibration, minor repairs - Chief Pilot RTS |
+| Level 2 | Person Responsible for RPAS Maintenance, or a member they authorize | Firmware, calibration, minor repairs - RTS by the Person Responsible for RPAS Maintenance or the authorized member |
 | Level 3 | DJI Authorized Service | Major repairs, warranty work - Service Center RTS |
 
 ---
@@ -1270,6 +1284,7 @@ Signatures on file. Original signed document retained per Safety Manual 7 (Quali
 | 2026-08-12 | 2.1 | Regional scope wording; aircraft eligibility; payload delivery maintenance, checklists and records added; fixed timings removed | Dustin Wales |
 | 2026-08-13 | 2.2 | Old document IDs replaced with section references | Dustin Wales |
 | 2026-11-23 | 2.3 | BVLOS checklist wording: Level 1 Complex required | Dustin Wales |
+| 2026-12-08 | 2.4 | Person Responsible for RPAS Maintenance appointed per Organization and may be any member trained to provide maintenance; third-party coordination and named maintenance roster added. STSC-003 checklist: SFOC verified, air traffic notified, certified visual observer, height limit set. Records: work instructions retained, modification details, registration records, 24-month retention. Servicing procedures identified. Aircraft figures corrected; wind limits follow the manufacturer's limit; Medium RPA section renumbered 1.8 | Dustin Wales |
 
 **Document Author:** Dustin Wales
 
@@ -1361,7 +1376,7 @@ When experiencing a fly-away or lost link emergency requiring ATC notification:
 | Airspace | Max RPAS Altitude | Notes |
 |----------|-------------------|-------|
 | Time-Critical SAR (certificate / RPOC) | 400' AGL | No ATS coordination required in uncontrolled airspace |
-| STSC-003 (valid SFOC) | Up to 1000' AGL | ATS coordination per SFOC conditions |
+| STSC-003 (valid SFOC) | Up to 1000' AGL or the lower SFOC limit | Uncontrolled airspace only; any coordination the SFOC requires |
 | STSC-004 BVLOS | 400' AGL | Low-risk corridor operations |
 | Near airports (controlled) | 0' without authorization | Requires specific authorization |
 | Near heliports | 0' without coordination | Direct coordination required |
@@ -1394,8 +1409,8 @@ Complete within 2-3 minutes for urgent SAR deployment:
 
 | Parameter | GO | CAUTION | NO-GO |
 |-----------|-----|---------|-------|
-| Wind (sustained) | <10 m/s | 10-15 m/s | >15 m/s |
-| Gusts | <12 m/s | 12-18 m/s | >18 m/s |
+| Wind (sustained) | <10 m/s | 10-12 m/s | >12 m/s, or above the manufacturer's limit for the aircraft |
+| Gusts | <10 m/s | 10-12 m/s | >12 m/s, or above the manufacturer's limit for the aircraft |
 | Visibility | >5 km | 3-5 km | <3 km |
 | Ceiling | >500' AGL | 200-500' AGL | <200' AGL |
 | Precipitation | None | Light | Moderate/Heavy |
