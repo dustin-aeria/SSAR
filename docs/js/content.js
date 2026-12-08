@@ -5498,10 +5498,10 @@ This manual consolidates the Program's earlier standalone policies, procedures, 
 
 | Document | TRN-MANUAL |
 |----------|------------|
-| Version | 2.3 |
+| Version | 2.4 |
 | Effective | December 2026 |
 | Review Date | August 2027 |
-| Regulatory Reference | CAR 901.220, 901.56, 901.65, 901.66, Standard 922 |
+| Regulatory Reference | CAR 901.219, 901.56, 901.65, 901.66, Standard 922 |
 
 ---
 
@@ -5528,7 +5528,7 @@ This manual consolidates the Program's earlier standalone policies, procedures, 
 
 ### 1.1 Purpose
 
-This Training Program Manual establishes the comprehensive training requirements, pathways, and assessment standards for all Program RPAS operations personnel. This manual ensures compliance with CAR 901.220 (Training Program Requirements) and provides a structured progression from initial training through operational deployment and ongoing proficiency.
+This Training Program Manual establishes the comprehensive training requirements, pathways, and assessment standards for all Program RPAS operations personnel. This manual ensures compliance with CAR 901.219 (Training Program Requirements) and provides a structured progression from initial training through operational deployment and ongoing proficiency.
 
 ### 1.2 Training Philosophy
 
@@ -5553,10 +5553,12 @@ Progression is sequential: a member moves up when the previous level is complete
 
 > **How progression works.** A member moves to the next stage when they have completed the previous stage and both they and the trainer are satisfied they are ready. There are no hour minimums or elapsed-time gates between stages, because readiness varies by person and by aircraft and cannot be tracked usefully by the clock. Where this manual lists modules, drills, or flights, they are things to be trained on and demonstrated, repeated as many times as competence requires, not a quota to be counted off.
 
+Training given to Program members is delivered from this training program (CAR 901.219).
+
 ### 1.4 Regulatory Compliance
 
 All training complies with:
-- **CAR 901.220** - Training Program Requirements
+- **CAR 901.219** - Training Program Requirements
 - **CAR 901.56/901.65** - Recency Requirements
 - **CAR 901.66** - Certificate Access Requirements
 - **Standard 922** - RPAS Safety Assurance
@@ -5625,7 +5627,7 @@ Before every operation, all crew members must complete the IMSAFE self-assessmen
 
 **A visual observer applies to all operation types.** A VO may be used on any operation, whether one is required for that operation or simply useful to the crew.
 
-The certification requirement is the same throughout: **trained under this RPOC's training program** (CAR 901.219). No pilot certificate is required to act as a VO.
+The certification requirement is the same throughout: **trained under this RPOC's training program** (CAR 901.219). No pilot certificate is required to act as a VO. The one exception: on a flight above 400' AGL under an SFOC, the VO holds an RPA pilot certificate.
 
 | Requirement | Standard |
 |-------------|----------|
@@ -5728,6 +5730,12 @@ Upon completion of Foundation Training, trainees will be able to:
 - Crew Resource Management (CRM)
 - Communication protocols
 - Sterile cockpit discipline
+- Workload management
+- Flight path management and automation
+- Leadership, teamwork and self-management
+- Coordination and handover between crew members
+
+These topics follow the crew training list in AC 903-001 Issue 02 (OSO 9, 15 and 22).
 
 #### Practical Exercises
 - Emergency response drills:
@@ -5951,6 +5959,8 @@ Pilots must complete type-specific training for each operational aircraft:
 | **DJI M30T** | M30T systems, TB30 battery management, thermal/zoom operation, BS30 charging station |
 | **DJI Matrice 4TD** | M4TD systems, battery management, thermal/tele operation, O4 transmission |
 
+Type training includes servicing and ground handling of the aircraft: battery care and charging, storage, transport, set-up and pack-down (CAR 901.219).
+
 ### 4.5 Flight Hour Requirements
 
 | Requirement | Standard |
@@ -6070,14 +6080,14 @@ A pilot current on the M30T or M4TD is **not** thereby current on a medium RPA. 
 
 | Topic | Competency Code |
 |-------|-----------------|
-| ATC Coordination Procedures | ATC-01 |
+| Air Traffic Notification and SFOC Coordination | ATC-01 |
 | High Altitude Weather | WX-01 |
 | Airspace and Traffic | AS-01 |
 | Emergency Procedures | EM-01 |
 | SORA for High Altitude | SORA-01 |
 
 #### Learning Objectives
-- Execute proper ATC coordination per Standard 922
+- Notify local air traffic and complete any coordination the SFOC requires
 - Assess altitude-specific weather hazards
 - Identify and avoid traffic at altitude
 - Execute emergency descent procedure
@@ -6109,7 +6119,7 @@ A pilot current on the M30T or M4TD is **not** thereby current on a medium RPA. 
 All pilots qualified for SAR operations must complete training on time-critical scenario selection.
 
 #### Learning Objectives
-- Understand SFOC conditions for STSC-003, including required ATS coordination
+- Understand SFOC conditions for STSC-003, including any coordination the SFOC requires
 - Recognize when time-critical SAR activation requires STSC-004 fallback
 - Apply scenario selection decision matrix during Rapid Site Survey
 - Plan and execute effective search under 400' AGL constraint
@@ -6134,7 +6144,7 @@ All pilots qualified for SAR operations must complete training on time-critical 
 
 ### 6.1 Field VO Training Module
 
-**Required for all Visual Observers, on all operation types.** This module is the RPOC training that qualifies a person to act as a VO (CAR 901.219). No pilot certificate is required.
+**Required for all Visual Observers, on all operation types.** This module is the RPOC training that qualifies a person to act as a VO (CAR 901.219). No pilot certificate is required. The one exception: on a flight above 400' AGL under an SFOC, the VO holds an RPA pilot certificate.
 
 #### Content
 - VO role and responsibilities
@@ -6180,8 +6190,9 @@ Only personnel meeting the following criteria may serve as certified Program RPA
 | Flight Hours | demonstrated competence on the Program operational equipment| AirData logs |
 | Operational Experience | Minimum 1 year as operational Program RPAS pilot | Personnel records |
 | Certification | Valid Advanced RPAS Operator Certificate | TC certificate |
-| Scenario Endorsements | All Standard Scenario endorsements (STSC-003, STSC-004) | Endorsement records |
+| Scenario Endorsements | The Standard Scenario endorsements for the operations the Organization conducts | Endorsement records |
 | Risk Proficiency | Demonstrated proficiency in risk/hazard identification and control | Practical assessment |
+| Operations Manual Knowledge | Demonstrated knowledge of the Operations Manual (CAR 901.219) | Practical assessment |
 | Training | Complete the Program Train-the-Trainer module | Training record |
 | Currency | Maintain trainer recurrency requirements | Currency tracking |
 | Character | Good standing within the Program, no serious safety violations | AE review |
@@ -6263,6 +6274,7 @@ Only personnel meeting the following criteria may serve as certified Program RPA
 - Deliver constructive feedback effectively
 - Handle difficult conversations professionally
 - Motivate trainees for continued improvement
+- Maintain a professional student-instructor relationship
 
 **Content:**
 
@@ -6271,6 +6283,7 @@ Only personnel meeting the following criteria may serve as certified Program RPA
 | Feedback Principles | Timely, specific, balanced, actionable |
 | The Feedback Model | Situation-Behavior-Impact (SBI) model |
 | Difficult Conversations | Underperformance, attitude issues, failure notification |
+| Student-Instructor Relationships | Professional boundaries, a supportive learning environment, and no assessing of family or close relationships (Section 7.5) |
 
 **SBI Feedback Model:**
 
@@ -6410,7 +6423,7 @@ Flight Reviewers are senior trainers authorized to conduct formal proficiency as
 | Trainer Status | Established as a certified trainer, with a track record the Chief Pilot considers sufficient |
 | Training Conducted | Has trained pilots through to operational status |
 | Experience | Substantial operational flight experience across Program aircraft and operation types |
-| All Endorsements | Current STSC-003 and STSC-004 endorsements |
+| Endorsements | Current endorsements for the operations the Organization conducts |
 | Additional Training | Complete Flight Reviewer standardization |
 | AE Designation | Written designation from Accountable Executive |
 
@@ -6542,7 +6555,7 @@ The Program sets four participation requirements. Everything else in this manual
 
 | # | Requirement | Applies to |
 |---|-------------|------------|
-| 1 | **Onboarding training** completed before participating in Program operations | New members |
+| 1 | **Onboarding (indoctrination) training** completed before participating in Program operations | New members |
 | 2 | **Recurrent ground training**, 2 hours per year | All Program members |
 | 3 | **20 hours per year of drone team activity**, counting training, activations, flight time, exercises, maintenance sessions, and meetings | All Program members |
 | 4 | **1 drone task per year**, meaning participation in a tasking or a realistic exercise in any crew role | All Program members |
@@ -6892,7 +6905,7 @@ A one-page version of 12.3.4 and 12.3.5 is issued to all members and posted with
 
 ## 13. Training Records
 
-### 12.1 Required Records
+### 13.1 Required Records
 
 Per CAR 901.223, maintain records of:
 - All training completed with dates and durations
@@ -6903,7 +6916,7 @@ Per CAR 901.223, maintain records of:
 - Progression decisions and hold points
 - Annual Training Effectiveness Review records (Section 10.6)
 
-### 12.2 Pilot Training Record Template
+### 13.2 Pilot Training Record Template
 
 #### Pilot Information
 
@@ -6931,7 +6944,7 @@ Per CAR 901.223, maintain records of:
 | SAR Operations Training | | | |
 | Proficiency check (as required) | | | |
 
-### 12.3 Records Retention
+### 13.3 Records Retention
 
 | Record Type | Retention Period |
 |-------------|------------------|
@@ -6945,7 +6958,7 @@ Per CAR 901.223, maintain records of:
 
 ## 14. Document Control
 
-### 13.1 Document Approval
+### 14.1 Document Approval
 
 | Role | Name | Date |
 |------|------|------|
@@ -6954,7 +6967,7 @@ Per CAR 901.223, maintain records of:
 
 Signatures on file. Original signed document retained per Safety Manual 7 (Quality Assurance Program).
 
-### 13.2 Amendment / Revision History
+### 14.2 Amendment / Revision History
 
 | Date | Version | Description of Change | Approved By |
 |------|---------|----------------------|-------------|
@@ -6963,6 +6976,7 @@ Signatures on file. Original signed document retained per Safety Manual 7 (Quali
 | 2026-08-12 | 2.1 | Aircraft eligibility; payload delivery training added; competence-based progression replaces fixed timings and currency intervals; corridor training program replaces Section 11; progression levels | Dustin Wales |
 | 2026-08-13 | 2.2 | Visual observer qualification is Program training for all operation types (2.5.2, Section 6); old document IDs replaced with section references | Dustin Wales |
 | 2026-12-03 | 2.3 | Annual Training Effectiveness Review added (10.6); currency set at one drone task per year | Dustin Wales |
+| 2026-12-08 | 2.4 | Training citation corrected to CAR 901.219. Indoctrination training, servicing and ground handling, student-instructor relationships and trainer knowledge of the Operations Manual named. Crew training topics from AC 903-001 named. Visual observer certificate above 400 ft AGL under an SFOC. Air traffic notification replaces ATC coordination in STSC-003 training. Trainer endorsements match the operations the Organization conducts. Sections 13 and 14 renumbered | Dustin Wales |
 
 **Document Author:** Dustin Wales
 
