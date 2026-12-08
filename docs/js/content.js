@@ -1,6 +1,6 @@
 // the Program RPOC Content Data
 // Full comprehensive content from all 5 consolidated manuals
-// Generated: 2026-03-09 | Updated: 2026-12-08 (amendment logs rebuilt in every document)
+// Generated: 2026-03-09 | Updated: 2026-12-08 (approved changes applied; amendment logs rebuilt in every document)
 // The site reads its content from this file only. It mirrors the manual .md files in the repository.
 const RPOC_CONTENT_UPDATED = '2026-12-08T17:30:00Z';
 
@@ -8462,8 +8462,8 @@ Complete within 2-3 minutes for urgent SAR deployment:
 
 | Document | ADMIN-TRACKER |
 |----------|---------------|
-| Version | 2.0 |
-| Effective | August 2026 |
+| Version | 2.1 |
+| Effective | December 2026 |
 | Review Date | August 2027 |
 | Reference | CAR Part IX, Standard 922, RPOC Conditions |
 
@@ -8535,24 +8535,24 @@ This section provides a comprehensive tracking system for all RPOC compliance ob
 | Fly-Away Events | 0 | Chief Pilot |
 | Loss of Control Events | 0 | Chief Pilot |
 | Airspace Infractions | 0 | Chief Pilot |
-| Maintenance Overdue | 0 | Maintenance Manager |
+| Maintenance Overdue | 0 | Person Responsible for RPAS Maintenance |
 | Training Currency Lapses | 0 | Chief Instructor |
 | Safety Reports Submitted | Track monthly | Safety Officer |
 
 > **Due:** Last working day of each month
 > **Output:** SPI Status Report to AE
 
-### 2.2 Flight Hour Minimums
+### 2.2 Participation Tracking
 
 | Requirement | Standard | Evidence |
 |-------------|----------|----------|
-| Flight hours per aircraft type | 1 hour minimum | AirData logs |
-| Active trainer flight hours | 2 hours minimum | Training records |
+| Drone team activity | 20 hours per year per member (Training Manual 10.1) | Training and activity records |
+| Drone task | 1 per year per member, any crew role (Training Manual 10.1) | Flight logs and activity records |
 
 ### 2.3 Monthly Checklist
 
 - [ ] SPI Review completed
-- [ ] Flight hour minimums verified (all active pilots)
+- [ ] Participation tracked against the four Program requirements (Training Manual 10.1)
 - [ ] Equipment status verified (CLEAR/LOCKOUT tags current)
 - [ ] Battery health checks completed
 - [ ] Firmware update monitoring documented
@@ -8631,14 +8631,16 @@ This section provides a comprehensive tracking system for all RPOC compliance ob
 | Training Program | Records, currency, competency verification | Chief Instructor |
 | Safety Reporting | Reports processing, trend analysis | Safety Officer |
 
-### 4.3 STSC Currency Requirements (Every 6 Months)
+### 4.3 Program Requirements and Regulatory Recency Check
 
-| Scenario | Currency Requirement | Deadline |
-|----------|----------------------|----------|
-| STSC-003 (High Altitude) | 1 operation above 400' AGL | 6 months from last op |
-| STSC-004 (BVLOS) | 1 BVLOS operation (min 2 NM) | 6 months from last op |
+| Requirement | Standard | Source |
+|-------------|----------|--------|
+| Recurrent ground training | 2 hours per year | Training Manual 10.1 |
+| Drone team activity | 20 hours per year | Training Manual 10.1 |
+| Drone task | 1 per year, any crew role | Training Manual 10.1 |
+| Pilot certificate recency | Within the preceding 24 months (CAR 901.56, 901.65, 901.91) | Training Manual 10.2 |
 
-> **WARNING:** Loss of STSC currency requires re-endorsement by Chief Pilot
+> There are no fixed currency intervals for standard scenario endorsements. A pilot who is rusty on an aircraft type or operation flies with a trainer first (Training Manual 10.3).
 
 ---
 
@@ -8652,7 +8654,7 @@ This section provides a comprehensive tracking system for all RPOC compliance ob
 | **Safety Manual Review** | March 31 | Chief Pilot |
 | **People & Equipment Manual Review** | March 31 | Chief Pilot |
 | **Training Manual Review** | March 31 | Chief Instructor |
-| **Forms & Maintenance Manual Review** | March 31 | Maintenance Manager |
+| **Forms & Maintenance Manual Review** | March 31 | Person Responsible for RPAS Maintenance |
 | **RPOC Renewal/Review** | Per TC validity | AE |
 | **Insurance Renewal** | 30 days before expiry | AE |
 | **Full SMS Audit** | March | External/Safety Manager |
@@ -8663,28 +8665,24 @@ This section provides a comprehensive tracking system for all RPOC compliance ob
 | Requirement | Content | Duration |
 |-------------|---------|----------|
 | Annual Proficiency Check | Knowledge test, practical flight, emergency scenarios | ~2 hours |
-| Recurrent Ground Training | Updates, incidents, refresher | 4 hours |
-| SORA Refresher | SORA updates and review | 2 hours |
-| Human Factors Refresher | HF training review | 1 hour |
-| Emergency Procedures Practical | Hands-on emergency training | 2 hours |
+| Recurrent Ground Training | Regulatory changes, incidents, procedural changes, emergency procedures, human factors and SORA refresh, as relevant in the year (Training Manual 10.4) | 2 hours |
 
 ### 5.3 Equipment Annual Requirements
 
 | Requirement | Aircraft | Responsible |
 |-------------|----------|-------------|
-| Annual Maintenance Review | All aircraft | Maintenance Manager |
+| Annual Maintenance Review | All aircraft | Person Responsible for RPAS Maintenance |
 | Firmware Audit | All aircraft, controllers, batteries | Chief Pilot |
-| Battery Retirement Assessment | All batteries | Maintenance Manager |
-| Full Functional Flight Test | All aircraft | Maintenance Manager |
+| Battery Retirement Assessment | All batteries | Person Responsible for RPAS Maintenance |
+| Full Functional Flight Test | All aircraft | Person Responsible for RPAS Maintenance |
 
 ### 5.4 Annual Checklist
 
 - [ ] All manual reviews completed and signed
 - [ ] All pilot proficiency checks completed
-- [ ] Annual ground training delivered (4 hours)
-- [ ] SORA refresher completed (2 hours)
-- [ ] Human factors refresher completed (1 hour)
-- [ ] Emergency procedures practical completed (2 hours)
+- [ ] Annual recurrent ground training delivered (2 hours)
+- [ ] Each member's four Program requirements checked (Training Manual 10.1)
+- [ ] Pilot certificate recency checked for every pilot (24 months)
 - [ ] Full SMS audit completed
 - [ ] SORA compliance review completed
 - [ ] Insurance renewed
@@ -8696,35 +8694,36 @@ This section provides a comprehensive tracking system for all RPOC compliance ob
 
 ## 6. Pilot Currency Requirements
 
-### 6.1 General Currency (All Pilots)
+Currency follows Training Manual Section 10. There are no fixed flight-count or flight-hour intervals.
 
-| Requirement | Period | Standard | Consequence of Lapse |
-|-------------|--------|----------|----------------------|
-| Flight Currency | 90 days | 3 flights | Supervised flights required |
-| Aircraft Type Currency | 90 days | 1 flight per type | Cannot fly that type |
-| Monthly Hours | 30 days | 1 hour per type | Currency at risk |
+### 6.1 The Four Program Requirements (All Members)
 
-### 6.2 STSC Endorsement Currency
+| # | Requirement | Applies to |
+|---|-------------|------------|
+| 1 | Onboarding (indoctrination) training completed before participating in Program operations | New members |
+| 2 | Recurrent ground training, 2 hours per year | All Program members |
+| 3 | 20 hours per year of drone team activity: training, activations, flight time, exercises, maintenance sessions and meetings | All Program members |
+| 4 | 1 drone task per year: a tasking or a realistic exercise, in any crew role | All Program members |
 
-| Endorsement | Period | Standard | Consequence of Lapse |
-|-------------|--------|----------|----------------------|
-| STSC-003 | 6 months | 1 high-altitude op | Re-endorsement required |
-| STSC-004 | 6 months | 1 BVLOS op (2+ NM) | Re-endorsement required |
+Members who do not meet these participate case by case at the Chief Pilot's discretion (Training Manual 10.1).
 
-### 6.3 Loss of Currency Reinstatement
+### 6.2 Regulatory Recency (All Pilots)
 
-| Lapse Duration | Reinstatement Requirement |
-|----------------|---------------------------|
-| 90 days - 6 months | 2 supervised flights with certified trainer |
-| Over 6 months | Complete full Advanced Training program |
+| Requirement | Standard |
+|-------------|----------|
+| Pilot certificate recency | Within the 24 months preceding a flight, the pilot has been issued a certificate, or completed an examination, flight review or recurrent training activity (CAR 901.56, 901.65, 901.91) |
+| Proof carried | Certificate and recency documentation easily accessible during operations (CAR 901.57, 901.66, 901.92) |
+
+### 6.3 Staying Comfortable and Competent
+
+A pilot who feels rusty on an aircraft type or operation, or whom the Chief Pilot judges to be rusty, flies with a trainer before taking an operational tasking (Training Manual 10.3).
 
 ### 6.4 Trainer Currency
 
 | Requirement | Period | Standard |
 |-------------|--------|----------|
-| Flight Hours | Monthly | 2 hours minimum |
+| Program Requirements | Annual | The four Program requirements |
 | Training Activity | Quarterly | Conduct training at least once |
-| All Pilot Recurrency | Annual | Maintain all requirements |
 | Trainer Evaluation | 24 months | Operations Manager evaluation |
 
 ---
@@ -8739,7 +8738,7 @@ This section provides a comprehensive tracking system for all RPOC compliance ob
 | Safety & Emergency Manual | Chief Pilot | AE | AE + Chief Pilot |
 | People & Equipment Manual | Chief Pilot | AE | AE + Chief Pilot |
 | Training Manual | Chief Instructor | Chief Pilot | AE |
-| Forms & Maintenance Manual | Maintenance Manager | Chief Pilot | AE |
+| Forms & Maintenance Manual | Person Responsible for RPAS Maintenance | Chief Pilot | AE |
 
 ### 7.2 Biennial Reviews (Every 2 Years)
 
@@ -8801,7 +8800,7 @@ This section provides a comprehensive tracking system for all RPOC compliance ob
 | January | Q4 Scenario Debrief | All pilots | 2 |
 | February | Currency Flight Sessions | As needed | Varies |
 | March | Annual Proficiency Checks | All pilots | 2 each |
-| March | Recurrent Ground Training | All pilots | 4 |
+| March | Recurrent Ground Training | All pilots | 2 |
 | April | SORA Refresher | All pilots | 2 |
 | May | Spring Drone Summit | All pilots | 8 |
 | June | Emergency Procedures Practical | All pilots | 2 |
@@ -8812,18 +8811,15 @@ This section provides a comprehensive tracking system for all RPOC compliance ob
 | November | Cold Weather Training | All pilots | 2 |
 | December | Year-End Review | All pilots | 2 |
 
-### 9.2 Training Hour Requirements Summary
+### 9.2 Annual Requirements Summary
 
-| Training Type | Annual Hours | Notes |
-|---------------|--------------|-------|
-| Recurrent Ground | 4 | Mandatory |
-| SORA Refresher | 2 | Mandatory |
-| Human Factors | 1 | Mandatory |
-| Emergency Practical | 2 | Mandatory |
-| Drone Summits | 16 | 2 x 8-hour events |
-| Scenario Training | 8-12 | Quarterly |
-| Currency Flights | As needed | Per pilot status |
-| **TOTAL MINIMUM** | **33+ hours** | Per pilot annually |
+| Requirement | Annual | Notes |
+|-------------|--------|-------|
+| Recurrent ground training | 2 hours | Mandatory (Training Manual 10.1) |
+| Drone team activity | 20 hours | Counts training, activations, flight time, exercises, maintenance sessions and meetings |
+| Drone task | 1 | A tasking or a realistic exercise, in any crew role |
+
+The calendar in 9.1 lists the activities offered through the year. Attendance counts toward the 20 hours. The sessions are not separate minimums.
 
 ---
 
@@ -8939,24 +8935,22 @@ This section provides a comprehensive tracking system for all RPOC compliance ob
 
 ### Every 30 Days
 - [ ] SPI Review (last day of month)
-- [ ] Flight hour minimums verified
+- [ ] Participation records updated
 - [ ] Battery health checks
 
 ### Every 90 Days
-- [ ] Flight currency (3 flights)
-- [ ] Aircraft type currency (1 flight per type)
 - [ ] Audits (Operations, Maintenance)
 
 ### Every 6 Months
-- [ ] STSC-003 currency (1 high-alt op)
-- [ ] STSC-004 currency (1 BVLOS op)
 - [ ] Management Review (June, December)
 - [ ] Training & Safety Audits
 
 ### Every 12 Months
 - [ ] Document reviews (all manuals)
 - [ ] Proficiency checks (all pilots)
-- [ ] Ground training (4 hours)
+- [ ] Recurrent ground training (2 hours)
+- [ ] 20 hours of drone team activity and 1 drone task per member
+- [ ] Pilot certificate recency (24 months)
 - [ ] Full SMS audit
 - [ ] SORA compliance review
 - [ ] Insurance renewal
@@ -8970,6 +8964,7 @@ This section provides a comprehensive tracking system for all RPOC compliance ob
 |------|---------|----------------------|-------------|
 | 2026-03-10 | 1.0 | Created | Dustin Wales |
 | 2026-08-11 | 2.0 | Regulatory update; S2S rebrand; multi-organization generalization | Dustin Wales |
+| 2026-12-08 | 2.1 | Currency aligned with Training Manual 10: the four Program requirements and regulatory recency replace the 90-day, monthly and 6-month currency scheme. Person Responsible for RPAS Maintenance replaces Maintenance Manager | Dustin Wales |
 
 ---
 
