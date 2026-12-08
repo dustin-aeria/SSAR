@@ -6,8 +6,8 @@
 
 | Document | OPS-MANUAL |
 |----------|------------|
-| Version | 2.3 |
-| Effective | November 2026 |
+| Version | 2.4 |
+| Effective | December 2026 |
 | Review Date | August 2027 |
 | Regulatory Reference | CAR 901.217-901.223, Standard 922, STSC-003, STSC-004 |
 
@@ -47,7 +47,7 @@ The manual is written to accommodate the full breadth of SAR operation types rat
 
 - Visual Line of Sight (VLOS) operations, including Extended VLOS and sheltered operations (CARs Part IX, Division V)
 - Level 1 Complex Operations: low-risk BVLOS under an RPAS Operator Certificate (CARs Part IX, Division VI)
-- High Altitude VLOS operations above 400' AGL up to 1000' AGL (STSC-003), where the Organization holds a valid SFOC
+- High Altitude VLOS operations above 400' AGL up to the SFOC altitude limit, 1000' AGL maximum (STSC-003), where the Organization holds a valid SFOC
 - Low-Risk BVLOS with visual observer DAA (STSC-004), by Level 1 Complex pilots, where the Organization holds a valid SFOC
 - Medium RPA operations for payload delivery (Section 13)
 
@@ -65,6 +65,8 @@ The Canadian Aviation Regulations are the governing authority for all Program op
 #### 1.3.1 Core Operating Rule
 
 > **Fly within the parameters your pilot certificate allows. Operations beyond those parameters require a valid SFOC held by your Organization, and only pilots granted privileges under that SFOC may conduct them, in accordance with its conditions.**
+
+> **Order of authority: fly under the Basic certificate where the task fits it, then the Advanced certificate. Use the SFOC only when the task needs what the certificates do not allow.**
 
 The Program permits each pilot the privileges of their pilot certificate and/or the Organization's SFOC, within its conditions.
 
@@ -110,17 +112,21 @@ Each Organization maintains its own certificate register internally and referenc
 
 The register is made available to Transport Canada on request (CAR 901.217(4), 901.221(2)) and reviewed at least annually.
 
+This manual, the maintenance control manual (Forms & Maintenance Manual) and the records kept under CAR 901.223 are also made available to the Minister on request (CAR 901.217(4)).
+
 ### 2.3 Accountable Executive Accountability - CAR 901.217 and 901.218
 
 Each Organization appoints an Accountable Executive (CAR 106.02, CAR 901.218(2)) who:
 
-1. **Has overall responsibility** for operations authorized under the Organization's RPOC, including compliance with the Canadian Aviation Regulations, RPOC conditions, and Program policies
-2. **Is accountable to Transport Canada** for all RPAS operations conducted under the authority of that RPOC
-3. **Ensures adequate resources** are available for safe operations, maintenance, training, and safety management
+1. **Has overall responsibility** for operations authorized under the Organization's RPOC or SFOC, including compliance with the Canadian Aviation Regulations, RPOC and SFOC conditions, and Program policies
+2. **Is accountable to Transport Canada** for all RPAS operations conducted under the authority of that RPOC or SFOC
+3. **Has control of the financial and human resources** needed for safe operations, maintenance, training, and safety management
 4. **Maintains authority** to suspend operations, ground aircraft, or restrict pilot privileges when safety concerns arise
 5. **Controls the safety processes** required by CAR 901.218 and cannot delegate this accountability
 
-Each Organization also appoints a Person Responsible for RPAS Maintenance (CAR 901.220) and designates a Pilot-in-Command for every Level 1 Complex (Division VI) operation (CAR 901.222).
+Each Organization also appoints a Person Responsible for RPAS Maintenance (CAR 901.220) and designates a Pilot-in-Command for every operation, including every Level 1 Complex (Division VI) operation (CAR 901.222) and every operation under an SFOC.
+
+When the Accountable Executive is replaced, the Organization sends Transport Canada a signed statement that the new Accountable Executive has accepted the responsibilities of the position, within 30 days after the appointment.
 
 ### 2.4 Authorized Operations
 
@@ -128,8 +134,8 @@ Operations available to Program pilots depend on the pilot certificate held and 
 
 | Pilot Certificate | Under Organization RPOC | Under Organization SFOC (if held and granted) |
 |-------------------|-------------------------|-----------------------------------------------|
-| Advanced (CAR 901.64) | VLOS / EVLOS / sheltered operations per Division V, max 400' AGL | STSC-003 High Altitude VLOS to 1000' AGL per SFOC conditions. No BVLOS: BVLOS requires Level 1 Complex |
-| Level 1 Complex (CAR 901.90) | All Advanced privileges, plus Division VI BVLOS: uncontrolled airspace, max 400' AGL, over sparsely populated areas or at least 1 km from populated areas | STSC-003 High Altitude VLOS to 1000' AGL; STSC-004 Low-Risk BVLOS; both per SFOC conditions |
+| Advanced (CAR 901.64) | VLOS / EVLOS / sheltered operations per Division V, max 400' AGL | STSC-003 High Altitude VLOS to the SFOC altitude limit (1000' AGL maximum) per SFOC conditions. No BVLOS: BVLOS requires Level 1 Complex |
+| Level 1 Complex (CAR 901.90) | All Advanced privileges, plus Division VI BVLOS: uncontrolled airspace, max 400' AGL, over sparsely populated areas or at least 1 km from populated areas | STSC-003 High Altitude VLOS to the SFOC altitude limit (1000' AGL maximum); STSC-004 Low-Risk BVLOS; both per SFOC conditions |
 
 ### 2.5 Pilot Certification Requirements
 
@@ -146,7 +152,7 @@ Additional privileges:
 
 - **Division VI BVLOS (under the Organization's RPOC):** requires the Level 1 Complex certificate (CAR 901.89) and a designated PIC for the operation (CAR 901.222)
 - **STSC-003 / STSC-004 (under the Organization's valid SFOC):** requires the pilot to be granted privileges under that SFOC and to comply with its conditions. STSC-004 also requires a Level 1 Complex certificate
-- **Visual Observers:** A visual observer is a crew member trained to assist the pilot in ensuring the safe conduct of a flight (CAR 900.01). **VOs apply to all operation types**, and the qualification is the same throughout: the person must be trained under this RPOC's training program (CAR 901.219). No pilot certificate is required to act as a VO. A trained VO may be used on any operation, whether a VO is required for that operation or simply useful. Two additional requirements come from the regulations for specific operations and sit on top of the RPOC training, they do not replace it: for extended VLOS the VO must also hold a pilot certificate and remain within 2 NM of the aircraft (CAR 901.75), and where BVLOS relies on visual observer detect and avoid, VO training must meet Standard 923 (CAR 901.95(2))
+- **Visual Observers:** A visual observer is a crew member trained to assist the pilot in ensuring the safe conduct of a flight (CAR 900.01). **VOs apply to all operation types**, and the qualification is the same throughout: the person must be trained under this RPOC's training program (CAR 901.219). No pilot certificate is required to act as a VO, with one exception: on a flight above 400' AGL under an SFOC, the VO holds an RPA pilot certificate. A trained VO may be used on any operation, whether a VO is required for that operation or simply useful. Two additional requirements come from the regulations for specific operations and sit on top of the RPOC training, they do not replace it: for extended VLOS the VO must also hold a pilot certificate and remain within 2 NM of the aircraft (CAR 901.75), and where BVLOS relies on visual observer detect and avoid, VO training must meet Standard 923 (CAR 901.95(2))
 
 ### 2.6 Operating Area
 
@@ -183,7 +189,7 @@ This Concept of Operations outlines RPAS operations conducted under the S2S SAR 
 
 - **VLOS, EVLOS, and sheltered operations (CARs Division V):** conducted under the pilot's certificate
 - **Level 1 Complex Operations (CAR 901.87):** BVLOS in uncontrolled airspace, max 400' AGL, under the Organization's RPOC by Level 1 Complex pilots
-- **(STSC-003)** VLOS above 400' AGL up to 1000' AGL, under the Organization's valid SFOC
+- **(STSC-003)** VLOS above 400' AGL up to the SFOC altitude limit (1000' AGL maximum), under the Organization's valid SFOC
 - **(STSC-004)** BVLOS over low-risk ground areas using visual observer DAA, by Level 1 Complex pilots under the Organization's valid SFOC
 - **Medium RPA operations** for payload delivery, per Section 13
 
@@ -210,8 +216,8 @@ The S2S SAR Drone Program provides RPAS capability to the volunteer search and r
 |-----------|--------|
 | Type of Operation | Visual Line-of-Sight (VLOS) operations above 400 ft AGL |
 | Operational Area | Anywhere within the Program boundary; minimum distance per CAR Part 901 |
-| Altitude | Limited by VLOS; RPA must descend below 400 ft AGL or enter Atypical Airspace within one minute |
-| Airspace | Uncontrolled only; ≥2 NM horizontal and 500 ft vertical from controlled airspace |
+| Altitude | Maximum 1000' AGL, or the lower limit set by the SFOC or by nearby controlled airspace. Limited by VLOS; RPA must descend below 400 ft AGL or enter Atypical Airspace within one minute |
+| Airspace | Uncontrolled only; ≥2 NM horizontal and 1500 ft vertical from controlled airspace |
 | Risk Assessment | Assigned SORA SAIL II |
 
 **Altitude Rationale:** Standard flight operations are conducted at 400' AGL using terrain-following profiles. The 1000' AGL maximum accommodates Return-to-Home (RTH) scenarios in mountainous terrain where the operator cannot maintain terrain-following and the RPAS must climb to safely clear obstacles.
@@ -377,8 +383,8 @@ The following aircraft are the models most widely used by SAR organizations at p
 
 | Aircraft | MTOM | Notes |
 |----------|------|-------|
-| DJI M30T | 3.77 kg | Reference type; specifications and procedures documented below |
-| DJI Matrice 4TD | 2.3 kg | Reference type; specifications and procedures documented below |
+| DJI M30T | 4.07 kg | Reference type; specifications and procedures documented below |
+| DJI Matrice 4TD | 2.09 kg | Reference type; specifications and procedures documented below |
 
 Where this documentation gives model-specific procedures, checklists, or figures for these types, the equivalent information for any other eligible aircraft is drawn from that aircraft's flight manual and recorded in the Organization's aircraft register.
 
@@ -388,13 +394,13 @@ Where this documentation gives model-specific procedures, checklists, or figures
 |---------------|-------|
 | Manufacturer | DJI |
 | Model | Matrice 30T |
-| MTOW | 3770g |
+| MTOW | 4069 g (3770 g with two batteries, no added payload) |
 | Category | Small RPAS (>250g, <25kg) |
 | Propulsion | 4-rotor electric |
 | Sensors | Wide, Zoom, Thermal, Laser Rangefinder |
 | Max Flight Time | 41 minutes |
 | Operating Temperature | -20°C to 50°C |
-| Wind Resistance | 15 m/s |
+| Wind Resistance | 12 m/s |
 | Transmission Range | 15 km (O3 Enterprise) |
 | Battery Type | TB30 (5880 mAh) |
 | IP Rating | IP55 |
@@ -407,11 +413,11 @@ Where this documentation gives model-specific procedures, checklists, or figures
 |---------------|-------|
 | Manufacturer | DJI |
 | Model | Matrice 4TD |
-| MTOW | 2145g |
+| MTOW | 2090 g |
 | Category | Small RPAS (>250g, <25kg) |
 | Propulsion | 4-rotor electric |
 | Sensors | Wide, Tele, Thermal |
-| Max Flight Time | 45 minutes |
+| Max Flight Time | 54 minutes (47 minutes hover) |
 | Operating Temperature | -20°C to 45°C |
 | Wind Resistance | 12 m/s |
 | Transmission Range | 20 km (O4 Enterprise) |
@@ -420,7 +426,7 @@ Where this documentation gives model-specific procedures, checklists, or figures
 | GNSS | GPS + GLONASS + Galileo + BeiDou |
 | RTK Support | Yes (Network RTK) |
 
-### 4.4 RPAS Capability Requirements
+### 4.5 RPAS Capability Requirements
 
 All authorized RPAS must be capable of:
 - Flying 8 NM
@@ -438,12 +444,14 @@ All authorized RPAS must be capable of:
 
 > **Core Operating Rule: Fly within the parameters your pilot certificate allows. Operations beyond those parameters require a valid SFOC held by your Organization, and only pilots granted privileges under that SFOC may conduct them, in accordance with its conditions.**
 
+> **Order of authority: fly under the Basic certificate where the task fits it, then the Advanced certificate. Use the SFOC only when the task needs what the certificates do not allow.**
+
 | Operation | Authority | Pilot Requirement |
 |-----------|-----------|-------------------|
 | VLOS / EVLOS / sheltered, max 400' AGL | Pilot certificate (Divisions IV / V) | Advanced or Level 1 Complex |
 | Low-Risk BVLOS, max 400' AGL, uncontrolled airspace | Organization RPOC (Division VI) | Level 1 Complex |
 | Low-Risk BVLOS with visual observer DAA (STSC-004) | Organization's valid SFOC | Level 1 Complex, granted under the SFOC |
-| High Altitude VLOS above 400' to 1000' AGL (STSC-003) | Organization's valid SFOC | Advanced or Level 1 Complex, granted under the SFOC |
+| High Altitude VLOS above 400' AGL to the SFOC altitude limit, 1000' AGL maximum (STSC-003) | Organization's valid SFOC | Advanced or Level 1 Complex, granted under the SFOC |
 
 STSC-003 and STSC-004 are Transport Canada standard scenarios (AC 903-001, Appendix D) used by participating organizations to apply for and operate under SFOCs. Where no valid SFOC is held, those envelopes are not available and operations are limited to certificate privileges.
 
@@ -455,11 +463,11 @@ STSC-003 and STSC-004 are Transport Canada standard scenarios (AC 903-001, Appen
 |-----------|------------------------------|-----------------|-----------------|
 | Operation Type | Low-Risk BVLOS | High Altitude VLOS | Low-Risk BVLOS |
 | Visibility | BVLOS permitted | VLOS maintained | BVLOS permitted |
-| Max Altitude | 400' AGL | 1000' AGL | 400' AGL |
+| Max Altitude | 400' AGL | 1000' AGL, or the lower limit set by the SFOC or by nearby controlled airspace | 400' AGL |
 | Ground Environment | Sparsely populated (more than 5, up to 25 people/km²) or at least 1 km from a populated area (CAR 901.87) | Per SFOC conditions | Sparsely populated per SFOC conditions |
 | Airspace | Uncontrolled only | Uncontrolled (Class G) | Uncontrolled (Class G) |
 | Aerodrome Standoff | At least 5 NM from listed aerodromes (CAR 901.47(3)) | Per SFOC conditions | At least 5 NM from listed aerodromes |
-| ATS Coordination | Not required | Required per SFOC conditions | Not required |
+| ATS Coordination | Not required | Any the SFOC requires | Not required |
 | Pilot Certificate | Level 1 Complex | Advanced or higher, granted under SFOC | Level 1 Complex, granted under SFOC |
 
 ### 5.3 Level 1 Complex BVLOS Operations (Division VI, under RPOC)
@@ -485,47 +493,35 @@ STSC-003 and STSC-004 are Transport Canada standard scenarios (AC 903-001, Appen
 
 ### 5.4 STSC-003 High Altitude VLOS Procedures (SFOC Required)
 
-STSC-003 operations may only be conducted where the Organization holds a valid SFOC authorizing them, by pilots granted privileges under that SFOC. STSC-003 operates within a maximum altitude of 1000' AGL. Standard operations are conducted at 400' AGL using terrain-following profiles. The 1000' AGL ceiling accommodates Return-to-Home (RTH) emergency scenarios in mountainous terrain where terrain-following cannot be maintained.
+STSC-003 operations may only be conducted where the Organization holds a valid SFOC authorizing them, by pilots granted privileges under that SFOC. STSC-003 operates within a maximum altitude of 1000' AGL, or the lower limit set by the SFOC or by nearby controlled airspace. Standard operations are conducted at 400' AGL using terrain-following profiles. The 1000' AGL ceiling accommodates Return-to-Home (RTH) emergency scenarios in mountainous terrain where terrain-following cannot be maintained.
 
 #### 5.4.1 STSC-003 Operational Limitations
 
-- Maximum altitude: 1000' AGL
+- Maximum altitude: 1000' AGL, or the lower limit set by the SFOC or by nearby controlled airspace
+- Flights stay at least 2 NM horizontally and 1500 ft vertically from controlled airspace
 - Minimum weather: 3 SM visibility, clear of cloud
-- Daylight operations only (unless night ops approved)
+- Day or night. At night the RPA carries position lights that keep it visible to the pilot and visual observers (CAR 901.39)
 - VLOS maintained at all times
-- ATS coordination completed in accordance with the SFOC conditions before operations
+- Uncontrolled airspace only. Any coordination the SFOC requires is completed before operations
+- Built-up areas are excluded (Section 6.8.3)
+- Crew per Section 5.8
 
-#### 5.4.2 ATS Coordination Protocol
+#### 5.4.2 Air Traffic Notification and Coordination
 
-> **MANDATORY: All STSC-003 operations require ATS coordination as a condition of the SFOC.**
+Local air traffic is notified at the start of any SAR response, because a SAR call-out is likely to bring helicopters into the area. Local operators are contacted when an operation above 400' AGL is planned (Section 8.8.3).
 
-##### Coordination Timeline (per SFOC conditions)
+STSC-003 is flown in uncontrolled airspace only. Any coordination the Organization's SFOC requires is completed before the flight.
 
-| Timing | Action | Method |
-|--------|--------|--------|
-| Advance notice per SFOC | Initial notification to appropriate ATS unit | Phone or online portal |
-| 12 hours prior | Confirm operation details | Phone/email confirmation |
-| 1 hour prior | Activation notification | Phone to ATS unit |
-| At completion | Termination notification | Phone to ATS unit |
+> If coordination required by the SFOC cannot be completed, STSC-003 privileges are not available for that mission. Operate within certificate privileges instead (Section 5.1).
 
-> If the coordination required by the SFOC cannot be completed, STSC-003 privileges are not available for that mission. Operate within certificate privileges instead (Section 5.1).
-
-##### ATS Units
-
-| Airspace | ATS Unit | Contact | Frequency |
-|----------|----------|---------|-----------|
-| Class G | Vancouver FIC | 1-866-WXBRIEF | 126.7 MHz |
-| Class E (>700' AGL) | Vancouver Centre | (604) 775-8800 | 132.35 MHz |
-| Within 5 NM CYSE | Squamish FSS | Coordinate via FIC | 122.2 MHz |
-| Helicopter Ops | Local heli ops | Via SAR tasking | As assigned |
+Contacts for the flight information centre, aerodromes and local operators are in Section 14 and in the Site Survey Master, Section 7.
 
 #### 5.4.3 Altitude Band Procedures
 
 | Altitude Band | Requirements | Additional Procedures |
 |---------------|--------------|----------------------|
 | Surface - 400' AGL | Standard VLOS | Normal operations |
-| 400' - 700' AGL | ATS coordination required | Enhanced VO positioning |
-| 700' - 1000' AGL | ATS coordination mandatory | Active radio communication, monitoring 126.7 |
+| Above 400' AGL to the SFOC altitude limit | SFOC conditions apply; visual observer who holds an RPA pilot certificate | Enhanced VO positioning; active radio watch on 126.7 MHz or the local frequency; descent below 400' AGL within one minute available at all times |
 
 #### 5.4.4 Emergency Descent Procedure
 
@@ -595,12 +591,12 @@ Follow the Safety & Emergency Manual, Section 2.5 (GPS Failure Procedures), incl
 
 #### 5.7.1 Selecting Authority Under Time Pressure
 
-When a SAR activation arrives, the PIC identifies the operating authority available now and flies within it. There is no notification decision tree: fly within the parameters your certificate allows, or under a valid SFOC if one is held and its conditions (including any ATS coordination) can be met before launch.
+When a SAR activation arrives, the PIC identifies the operating authority available now and flies within it. There is no notification decision tree: fly within the parameters your certificate allows, or under a valid SFOC if one is held and its conditions (including any coordination it requires) can be met before launch.
 
 | Authority Available | Capability |
 |---------------------|------------|
 | Pilot certificate only | VLOS / EVLOS / sheltered per Division V; L1C pilots may also fly Division VI BVLOS under the Organization's RPOC, max 400' AGL |
-| Valid SFOC, conditions met | Add STSC-003 high altitude VLOS (to 1000' AGL) and/or STSC-004 BVLOS for Level 1 Complex pilots, per the SFOC |
+| Valid SFOC, conditions met | Add STSC-003 high altitude VLOS (to the SFOC altitude limit, 1000' AGL maximum) and/or STSC-004 BVLOS for Level 1 Complex pilots, per the SFOC |
 
 #### 5.7.2 Operational Effectiveness at 400' AGL
 
@@ -618,7 +614,7 @@ When a SAR activation arrives, the PIC identifies the operating authority availa
 #### 5.7.4 Time-Critical Pre-Flight Checklist
 
 - [ ] Operating authority identified (certificate privileges / RPOC Division VI / valid SFOC)
-- [ ] If SFOC privileges used: SFOC valid, pilot granted, conditions (including ATS coordination) met
+- [ ] If SFOC privileges used: SFOC valid, pilot granted, conditions (including any coordination the SFOC requires) met
 - [ ] Maximum altitude set per authority selected
 - [ ] Terrain-following flight plan briefed
 - [ ] Crew briefed on operational constraints
@@ -628,8 +624,10 @@ When a SAR activation arrives, the PIC identifies the operating authority availa
 | Operation Type | Minimum Crew | Recommended |
 |----------------|--------------|-------------|
 | VLOS <400' AGL | PIC + 1 VO | PIC + 1 VO + 1 Assist |
-| STSC-003 up to 1000' | PIC + 2 VO | PIC + 2 VOs + 1 Assist |
+| STSC-003 above 400' AGL | PIC + 1 VO who holds an RPA pilot certificate | More VOs where the mission or traffic watch needs them |
 | BVLOS (Division VI or STSC-004) | PIC + 1 VO | PIC + 1 VO + 1 Assist |
+
+Crew above the minimum is set by the mission and its detect-and-avoid needs, and by any crew condition in the SFOC.
 
 ---
 
@@ -681,7 +679,7 @@ During the Rapid Site Survey, the PIC identifies the operating authority availab
 |-----------|--------------------|------------|
 | Pilot certificate (Division IV/V) | Always available to certified, current pilots | VLOS / EVLOS / sheltered, max 400' AGL |
 | Organization RPOC (Division VI) | Pilot holds Level 1 Complex certificate; Division VI conditions met (Section 5.3.1) | BVLOS, max 400' AGL, uncontrolled airspace, no ATS coordination required |
-| Organization SFOC | SFOC valid, pilot granted privileges, all SFOC conditions (including ATS coordination) can be met before launch | STSC-003 high altitude VLOS to 1000' AGL; STSC-004 BVLOS for Level 1 Complex pilots |
+| Organization SFOC | SFOC valid, pilot granted privileges, all SFOC conditions (including any coordination the SFOC requires) can be met before launch | STSC-003 high altitude VLOS to the SFOC altitude limit (1000' AGL maximum); STSC-004 BVLOS for Level 1 Complex pilots |
 
 > **This authority selection is a mandatory element of the Rapid Site Survey for all SAR callouts.**
 
@@ -726,7 +724,7 @@ During the Rapid Site Survey, the PIC identifies the operating authority availab
 
 #### 5. Operating Authority (Time-Critical)
 - [ ] Authority identified: certificate privileges / RPOC Division VI (L1C pilot) / valid SFOC
-- [ ] If SFOC privileges used: pilot granted, all SFOC conditions (incl. ATS coordination) met
+- [ ] If SFOC privileges used: pilot granted, all SFOC conditions (incl. any coordination the SFOC requires) met
 - [ ] Maximum altitude set per authority selected (400' AGL unless SFOC permits higher)
 - [ ] Terrain-following profile briefed
 - [ ] Crew briefed on operational constraints
@@ -752,7 +750,7 @@ The Program boundary is situated in the Sea to Sky corridor of British Columbia.
 
 #### 6.8.3 Population Density
 
-The Program region corresponds to the Squamish-Lillooet Regional District census district, with a population density of 3.1 people/km² across its four municipalities (Squamish, Whistler, Pemberton, and Lillooet). Municipal areas are excluded from operations, making the effective density in the operating area lower still.
+The Program region corresponds to the Squamish-Lillooet Regional District census district, with a population density of 3.1 people/km² across its four municipalities (Squamish, Whistler, Pemberton, and Lillooet). Built-up areas are excluded for flights under an SFOC, which makes the effective density for those flights lower still. A built-up area is anywhere with infrastructure, housing, encampments, parking or anything else that indicates people or infrastructure at risk who are not part of the operation. Basic and Advanced flights are made in built-up areas under the pilot's certificate and its distance rules.
 
 - **Gatherings of People:** Highly unlikely during SAR operations; if identified, planning includes 100' minimum mitigation
 - **Security Measures:** Launch/land location secured with signage, high-visibility pylons, and VO acting as barrier
@@ -1022,7 +1020,7 @@ To eliminate misunderstandings, crew members must use "Read-back/Hear-back" prot
 
 #### 8.8.1 Airspace Classification
 
-All operations within the Program boundary are in Class G airspace. Overlapping controlled airspace:
+Operations within the Program boundary are predominantly in Class G airspace. Controlled airspace and Class F areas are listed in the Site Survey Master, Section 7. Overlying controlled airspace:
 
 | Location | Airspace Class | Altitude Range |
 |----------|---------------|----------------|
@@ -1031,12 +1029,16 @@ All operations within the Program boundary are in Class G airspace. Overlapping 
 | North of Squamish to Cloudburst/Garibaldi | Class E | 700' AGL to 9500' MSL |
 | North of Garibaldi Lake to Daisy Lake | Class C | 9501' to 12,500' MSL |
 
-**Known Routes:** V321 at 11,000' (N/S) and T606 at 10,500' (NE/SW) cross over the Program area.
+SFOC flights above 400' AGL are not available beneath the Class E that starts at 700' AGL: the 1500 ft vertical buffer from controlled airspace cannot be met there.
+
+**Known Routes:** IFR routes cross over the Program area, including V321 at 11,000' (N/S) and T606 at 10,500' (NE/SW) over the southern corridor, and T618, T610 and T629 over the central and northern corridors. They are identified for crew awareness; the Program does not treat them as altitude limits. The list is in the Site Survey Master, Section 7.3.
 
 #### 8.8.2 Air Traffic Awareness
 
 Air traffic expected from:
 - Squamish Municipal Airport
+- Whistler Municipal Heliport and Green Lake
+- Pemberton Regional Airport
 - Local heliports
 - Vancouver Harbour
 
@@ -1047,7 +1049,8 @@ Air traffic expected from:
 - Visual Observers remain vigilant and communicate sightings in real-time
 - ROC-A radio actively monitored during all operations
 - ADS-B In notifications monitored for situational awareness
-- Pre-operation communication with flight schools and commercial operators when needed
+- Local air traffic is notified at the start of any SAR response
+- Local operators are contacted when an operation above 400' AGL is planned
 - Two-way communication capabilities required (cellular, radio, or the Program network); tested via signal check before ops
 
 ---
@@ -1056,7 +1059,7 @@ Air traffic expected from:
 
 #### 8.9.1 Purpose
 
-This section documents the Command, Control, and Communication (C3) link specifications for all Program RPAS to meet SAIL IV OSO#06 requirements for adequate C3 link performance.
+This section documents the Command, Control, and Communication (C3) link specifications for all Program RPAS to meet SAIL II OSO#06 requirements for adequate C3 link performance.
 
 #### 8.9.2 C3 Link Components
 
@@ -1317,7 +1320,7 @@ To mitigate battery failure and plastic brittleness in cold environments:
 
 #### 10.8.1 Purpose
 
-This section establishes the testing protocol to verify aircraft and crew capability to operate in adverse conditions as required by SAIL IV OSO#23/#24. The protocol ensures that procedures for handling deteriorating conditions are validated through controlled testing.
+This section establishes the testing protocol to verify aircraft and crew capability to operate in adverse conditions as required by SAIL II OSO#23/#24. The protocol ensures that procedures for handling deteriorating conditions are validated through controlled testing.
 
 #### 10.8.2 Adverse Conditions Categories
 
@@ -1817,6 +1820,7 @@ Conduct a brief team debrief before departing the site:
 | Task | Method | Timeline |
 |------|--------|----------|
 | Flight Log Sync | Upload flight logs to AirData | Same day |
+| Flight Record | Record the name of every crew member and the time of each flight against the aircraft (CAR 901.223). For SFOC flights, also record the maximum altitude flown | Same day |
 | Imagery Transfer | Offload photos/video to mission folder | Same day |
 | Incident Documentation | Complete incident report if applicable | Within 24 hours |
 | Equipment Status | Update equipment status in maintenance log | Same day |
@@ -1987,7 +1991,7 @@ The delivery is aborted, and the load returned or the flight terminated at a saf
 
 ## 14. Emergency Contacts
 
-### 13.1 Aviation Stakeholders
+### 14.1 Aviation Stakeholders
 
 | Organization | Type | Phone |
 |--------------|------|-------|
@@ -2033,7 +2037,7 @@ The delivery is aborted, and the load returned or the flight terminated at a saf
 
 ## 15. Document Control
 
-### 14.1 Document Approval
+### 15.1 Document Approval
 
 | Role | Name | Date |
 |------|------|------|
@@ -2042,7 +2046,7 @@ The delivery is aborted, and the load returned or the flight terminated at a saf
 
 Signatures on file. Original signed document retained per Safety Manual 7 (Quality Assurance Program).
 
-### 14.2 Amendment / Revision History
+### 15.2 Amendment / Revision History
 
 | Date | Version | Description of Change | Approved By |
 |------|---------|----------------------|-------------|
@@ -2054,10 +2058,17 @@ Signatures on file. Original signed document retained per Safety Manual 7 (Quali
 | 2026-08-12 | 2.1 | Regional scope wording; aircraft eligibility criteria replace the fixed model list; payload delivery added; competence-based progression replaces fixed timings and currency intervals; progression levels | Dustin Wales |
 | 2026-08-13 | 2.2 | Visual observer provisions apply to all operation types; old document IDs replaced with section references; concept of operations and flight profiles cover all SAR operation types | Dustin Wales |
 | 2026-11-23 | 2.3 | BVLOS requires Level 1 Complex; no BVLOS above 400 ft AGL; 2 km limit removed | Dustin Wales |
+| 2026-12-08 | 2.4 | SFOC provisions aligned with the STSC-003 application: order of authority, night flights, crew, altitude limit, 1500 ft buffer, air traffic notification, built-up areas. Accountable Executive, records and amendment procedure wording added. SAIL references, airspace notes and aircraft figures corrected. Sections renumbered | Dustin Wales |
 
 **Document Author:** Dustin Wales
 
 **Questions, updates, inquiries:** Dustin Wales, 604-849-2345
+
+### 15.3 Amendment Procedure and Distribution
+
+This manual is amended when operations change or when it no longer meets the Canadian Aviation Regulations (CAR 901.217(2)). An amendment is written in the Program repository, approved, entered in the revision history above with its date and version, and published to the Program site.
+
+The Program site is the controlled copy. Every Program member has access to it, and access to the manuals is a condition of flight (Section 3.6). Members are told of each amendment when it is published (CAR 901.217(3)).
 
 ### Document History
 
