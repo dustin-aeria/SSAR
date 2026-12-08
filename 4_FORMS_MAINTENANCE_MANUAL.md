@@ -6,8 +6,8 @@
 
 | Document | MNT-MANUAL |
 |----------|------------|
-| Version | 2.0 |
-| Effective | August 2026 |
+| Version | 2.3 |
+| Effective | November 2026 |
 | Review Date | August 2027 |
 | Regulatory Reference | CAR 901.221, Standard 922 |
 
@@ -1265,14 +1265,15 @@ Signatures on file. Original signed document retained per Safety Manual 7 (Quali
 
 | Date | Version | Description of Change | Approved By |
 |------|---------|----------------------|-------------|
-| 2026-03-09 | 1.0 | Initial consolidated Forms & Maintenance Manual | Dustin Wales |
+| 2026-03-09 | 1.0 | Complete revision: reformatted, moved online and rewritten for Level 1 Complex operations | Dustin Wales |
 | 2026-08-11 | 2.0 | Regulatory update (CARs Jan 2026, SORA v2.5); S2S rebrand; multi-organization generalization | Dustin Wales |
+| 2026-08-12 | 2.1 | Regional scope wording; aircraft eligibility; payload delivery maintenance, checklists and records added; fixed timings removed | Dustin Wales |
+| 2026-08-13 | 2.2 | Old document IDs replaced with section references | Dustin Wales |
+| 2026-11-23 | 2.3 | BVLOS checklist wording: Level 1 Complex required | Dustin Wales |
 
 **Document Author:** Dustin Wales
 
 **Questions, updates, inquiries:** Dustin Wales, 604-849-2345
-| | | | |
-| | | | |
 
 ### Document History
 
